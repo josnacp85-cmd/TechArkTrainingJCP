@@ -1,0 +1,1239 @@
+"2026-04-10 11:57:09,968 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBhmJQGi_34cg8NsQbnaPR8rqlfK58tShVR9k5VvmHnlOGmqHg1kr0LLmAldD5ZO76VxWWsvOlgbUFcHFCxm3_6FmcXA
+""2026-04-10 11:58:10,173 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 11:58:12,151 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 11:58:12,155 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 11:58:20,441 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOJONdruoxVRmdkf._98En8RAs7aKh_me_mP4FnC4VuuGn6E7vgNwJ36WGWORmNgiPAaDQjzAUQB1MLRyybtyOPItQ5q
+""2026-04-10 12:00:34,559 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAZ5Fi5E83tT1Wr9GvwdiRXoS1fSzYnEd86sM2hxoEp7qF5dcb1CFxVJdlxEJUxF3741Y1ZjWKPnLaxa12kba_nOUy42
+""2026-04-10 12:00:52,348 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:00:53,751 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 12:00:53,753 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 12:00:55,022 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFo8A6kGnjxIEEgFPjd3ZTijbpFzM4CitbYmTnzHnX7uVwIZ5y2UXiJqwN.VVysf77kjMd7MUDidWwRod1XjgJ1NE9uU
+""2026-04-10 12:01:01,825 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:01:41,787 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 12:01:43,226 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFXiQJ1l7mbBEI.Zd6_3Fkvhw50XO33bTWvLSa2zdz55Szv2r2yeVMocYSBzyoYtllM6RkvOHKdZXjyJAV5dKoOhoVJ1
+""2026-04-10 12:01:49,231 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:01:52,521 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 12:01:53,359 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCkRqBY4GfxFYL5Ea2ba96fVFKbyoqdn31tsYWZe.iuAumOlTKY4huBkVKavBLN9mnKpx01ipshssyJOSj2qR9eiPqGP
+""2026-04-10 12:01:59,269 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:02:00,193 [main] INFO com.automation.test.UserMenuDropDownTest - 128BCD360036FB4CDCED7DBD6FC94331
+""2026-04-10 12:02:00,233 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:128BCD360036FB4CDCED7DBD6FC94331
+""2026-04-10 12:02:00,233 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:128BCD360036FB4CDCED7DBD6FC94331
+""2026-04-10 12:02:00,233 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:FC839549071CB448E7DE20E8C040F5BB
+""2026-04-10 12:02:00,233 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:128BCD360036FB4CDCED7DBD6FC94331
+""2026-04-10 12:02:01,074 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOinOH.ENPgPZ_GMbGWiECn86qSlEpFqqpOt07BSN0L2Y930cYGWr4QjAIWI_odHxQCXHulnlCXUz2w2Rwx3yfh5HAm3
+""2026-04-10 12:02:22,324 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:02:23,973 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 12:07:36,304 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQB5iA3yUfqkeexkPXT1pqL4gfQFylGJBgDJkQ8jsvQvCt5cpL8M7gy36rh58e3dJmeljA1TyVzeYiwdcdpWNqfeDOoUy
+""2026-04-10 12:07:53,972 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:07:56,871 [main] INFO com.automation.test.UserMenuDropDownTest - E105EF50E9B221D6D48DFBA59F453EF3
+""2026-04-10 12:07:56,889 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:E105EF50E9B221D6D48DFBA59F453EF3
+""2026-04-10 12:07:56,889 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:E105EF50E9B221D6D48DFBA59F453EF3
+""2026-04-10 12:07:56,889 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:F8BA6DB86A850E6AC7AC88D623BE1C0A
+""2026-04-10 12:07:56,890 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:E105EF50E9B221D6D48DFBA59F453EF3
+""2026-04-10 12:10:52,830 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCc9A5ULlPDocuwWFNQOAggbxXgX6xS50rFHJF6Ki1q3OV.z5af8IyfJ4TMpjLmt3fbzUgRHkIVVuWQ8CIrnpf1YInMH
+""2026-04-10 12:11:11,640 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:11:13,045 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 12:11:13,049 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 12:11:15,400 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQNxhMNtJ9OpaiTi7G0WHrCFxTOQH.Yz58CFHOYrC4uA9IqGezLSG.iVeTkahNPi2a6iAFRcrgqrwtK2Qr74FjBF6rgVE
+""2026-04-10 12:11:22,306 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:12:04,230 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 12:12:05,981 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBdbu9rvh4A1hh_.Eext8nASmsMtppqDhEIYYIN0jw5n2k1uRU1IVTrCJTf9W3VxTWErAFEbVQHAjwV7c1UTPPW3pMb3
+""2026-04-10 12:12:13,681 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:12:16,755 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 12:12:17,843 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDvoNIrq_1FhoLzONijeDBl4wgBKk7752PQi3PURUbUjm0q.lO8qO4FnveoIFWecS3NwqUo9QO47rvlJIWDOToSvfjV8
+""2026-04-10 12:12:23,903 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:12:24,829 [main] INFO com.automation.test.UserMenuDropDownTest - 7484CA5CF781B4C33AF6C9CDD32D3DB8
+""2026-04-10 12:12:24,847 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:7484CA5CF781B4C33AF6C9CDD32D3DB8
+""2026-04-10 12:12:24,847 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:7484CA5CF781B4C33AF6C9CDD32D3DB8
+""2026-04-10 12:12:24,847 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:DCA8EB794679759ACC6510C35FDE81FF
+""2026-04-10 12:12:24,847 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:7484CA5CF781B4C33AF6C9CDD32D3DB8
+""2026-04-10 12:12:25,803 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQGWD8T8LHF41TRgR0.w5bvRdUuwOdmf5Nmh0rwvqsL4P5Div8yk2qPUGWuZqxRr2uOkKOeuTqOkbsJcT22TfhAj4Mzaw
+""2026-04-10 12:12:47,072 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:12:48,787 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 12:16:56,734 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQLZ.pY5V7fheJra9Vn47tVP8V11qTjhoWSlkr82HQrk6oTuAfQks0ectnOXqbu1giP3_0x56lHkV8if.itAD1g7Vzy7O
+""2026-04-10 12:17:15,438 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:17:17,370 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 12:17:17,387 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 12:17:19,294 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQN7vkh_RDLwxMZ2KHUwFwngB7Wfw6OXlzJ5KpDDLOHqlriMxgAVSlVWMY3kONvo2MOn2FUKEk0AadJ5znlD0SjGnkxYB
+""2026-04-10 12:17:26,212 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:18:06,808 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 12:18:08,521 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQETnhnBCC_0kMp8Z8bGBPj8iAazqpXUPP.L4JqYpyyxGJKLM0hzW4Kwoo19avKfEoWodAlLv9QCiJ9JiBVa_Hf0rv86F
+""2026-04-10 12:18:15,386 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:18:18,205 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 12:18:19,113 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAo_fzuWDELrO78tzZrBaT.V5.kn8ffc3D8GXQjW.oK_u27TjxpNo6uhSDDhmnQlj49Z.HG6_JMuwpfzqbk3F2eoWbkQ
+""2026-04-10 12:18:25,275 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:18:26,289 [main] INFO com.automation.test.UserMenuDropDownTest - A1F3E7AA7B7FE531D047D586E35CFB8A
+""2026-04-10 12:18:26,312 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:A1F3E7AA7B7FE531D047D586E35CFB8A
+""2026-04-10 12:18:26,312 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:A1F3E7AA7B7FE531D047D586E35CFB8A
+""2026-04-10 12:18:26,312 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:CFC950909F0D0005A35AA9DE74A9CC18
+""2026-04-10 12:18:26,312 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:A1F3E7AA7B7FE531D047D586E35CFB8A
+""2026-04-10 12:18:27,444 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMDdaYOx76jqrpTz8RDZOhO71dFiq.50.FDQq4pDszohuOrBxG1S_K4vxPonFfCjDTpFdQkBTNXrrN4WuVsvL1dv4S8t
+""2026-04-10 12:18:48,922 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:18:50,582 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 12:37:50,068 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAHhFOOpC9AvN8FDYQJtoOq1NiNtuQAU7fySHwHVFAgZoOWeweJHrx1KFYQYXaLAfRE4IoRwFRdVeuHGCzGTAIrIHzWM
+""2026-04-10 12:38:09,682 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:38:11,144 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 12:38:11,148 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 12:38:13,277 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKTSP3xVNmeO2CVzP.e_cei9Ok2GoM.4oc2t33treblTcn0K5Ugtrzr9RhUHkcvZQbiUWup.BiETaAHcrU_zyUMi_W6L
+""2026-04-10 12:38:22,283 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:39:00,576 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 12:39:02,632 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQO4z6LS5.K_rQFx.CVsXiq9D4L9Z_965JxRk3IKSI9Uh3q_c4aNNEFiHKK7nRvBtw61XTPfXkEOWzSkvSM_tyV9_1iS9
+""2026-04-10 12:39:08,977 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:39:12,519 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 12:39:14,059 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQGTodYCjTa.lFolGFFtfRmQp95XlahLfTEThn9Phijvab0YhBIkjzplm_6CnRsEYzyw.7EEqgZ5oq4B6KL6aA7ZuLQfa
+""2026-04-10 12:39:21,027 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:39:22,314 [main] INFO com.automation.test.UserMenuDropDownTest - DF57998C702671F4915CD132A6CF3A21
+""2026-04-10 12:39:22,342 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:DF57998C702671F4915CD132A6CF3A21
+""2026-04-10 12:39:22,342 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:DF57998C702671F4915CD132A6CF3A21
+""2026-04-10 12:39:22,342 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:A778078F9F8DE587C2FEE7E11AFC7247
+""2026-04-10 12:39:22,342 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:DF57998C702671F4915CD132A6CF3A21
+""2026-04-10 12:39:23,600 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQLMtqQt7lrGrjHyvLE.5CplYLCIpOxGluUl9e5z9OM76xTm6NKcaUjDVYrkc0tMXZHBA7oSoZZK_oXCX16ncknipwc8k
+""2026-04-10 12:39:45,203 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 12:39:46,963 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 14:13:16,052 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAtqoSEdSqI2XEYf6BhmxoqSPmX4VxNymm4nKkWkT2EppLgkREJdz1aNR5z2LHH4ARdPOroXHry.e6ToK50P_9axmu8O
+""2026-04-10 14:13:36,129 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:13:37,553 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 14:13:37,557 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 14:13:44,438 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQNsclGpYgFbMIt.MecifSBsaKUNIz.vVCa4EkUw3LyNgYSeIxqEwOPi.Wm9Dllq6KBfU_qq9GZs0OV_MymlZ9WjG3FNY
+""2026-04-10 14:14:24,249 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQP90yE3l6zRexeGQc.6wFmipmfkKaCrugGSRZjDcPKLFdImxlMLP_gO..GZqdGYXQVewFO0f0yn8SpEPtgK39xvmYvBG
+""2026-04-10 14:14:42,376 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:14:44,589 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 14:14:44,593 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 14:14:51,467 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOfKl4_TbKarCWblQ9Ei7C7Ods7TlCcmWw.hKsdNTj5tQ4sEs3JHn131.BmszMxS48hy2cDBesbrrBDOsJENcoHpTKLW
+""2026-04-10 14:15:34,501 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPPc6d3C2YOUSk3uzs8H5gyPfbVsiE2S_Gm.RIPNd2aJl.33yeZgCAxQ_NcXVSXautNGBZ2wEDPOo2ZpCGCazfk51CgD
+""2026-04-10 14:15:54,616 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:15:56,136 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 14:15:56,141 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 14:15:57,909 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQH.6rBgJCjiPfXG.r_dZ4sfZAHFZPaOdMK.K3zkEwcNRtEhg6vLVJeqdbsAqCJDzWn10T756FnY7Yw7DHGbWouKfN5BX
+""2026-04-10 14:16:04,843 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:16:45,122 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 14:16:46,868 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDQOiUA2dIZWdt0.NVXtR5Gp_zqEGQTaCbb8t6_beEymxyVc9V7U1a9aoOqC8FbtfFyjuwmbIWWgY2q4IPf8ol85Usde
+""2026-04-10 14:16:52,997 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:16:56,243 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 14:16:57,623 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPRWNXaCt39eJyQHtZxIvUtXGt3iukYUgKpRHeLb5OWCZkWJPYEiiRJCROVIx7a74Pt7aGFY0S5lXj.gxOsi.An5cdyU
+""2026-04-10 14:17:03,541 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:17:04,556 [main] INFO com.automation.test.UserMenuDropDownTest - B9A4957652E72D8FB2AA0EA5E183B8C7
+""2026-04-10 14:17:04,588 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:B9A4957652E72D8FB2AA0EA5E183B8C7
+""2026-04-10 14:17:04,588 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:B9A4957652E72D8FB2AA0EA5E183B8C7
+""2026-04-10 14:17:04,588 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:2701AD11FEED274BF3FE3E21B5C62C29
+""2026-04-10 14:17:04,588 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:B9A4957652E72D8FB2AA0EA5E183B8C7
+""2026-04-10 14:17:05,817 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDM4MARHgONj4bJlc54fEXg8psz9KDFAmAg8CG_._NKk71KYgZvClCthQia0bMzVW3Wf0Rip11CguVCeeoM0_PqoIpcS
+""2026-04-10 14:17:27,496 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:17:29,161 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 14:24:38,651 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBz8pzQno0mXKaxrml6u2qNF0Y5e4kNpfhVmHbLwQGyw6njyk4YBxyi5Rx2JSiGwJ_3tDJM7sAx0yiELS1Jqk7HOtPwY
+""2026-04-10 14:24:58,546 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:25:00,291 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 14:25:00,296 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 14:25:01,816 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQIlmWYcIU6RWMNX_fPVVQD4F64nmRmilcAbMI4C_6c0guUmbgmhz_0ZxO7GwCy_FHfRo9ReFoy9FG7AbAudyjVHHOmSH
+""2026-04-10 14:25:10,636 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:25:49,121 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 14:25:51,602 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQIVSUH4AFHPFqnXSmo_n2mjNxqxkvZKimgWiKNyOsWOtubWpvxSW4jAz_JVdXv9vx6Nuith9QqY93XOkrRNnW3P_PUoV
+""2026-04-10 14:25:58,908 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:26:01,990 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 14:26:03,477 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQJOhJFxZAy8d8jNbMHGMg0g4_D.4cabl1UuHysZ65gnJTbSRJtj6_d_3x1WEQ0AudGW50QKaEvj0A7okxXou18ZpdMEa
+""2026-04-10 14:26:09,539 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:26:10,582 [main] INFO com.automation.test.UserMenuDropDownTest - 816B0C0D44B578E634782C9123DC1EE7
+""2026-04-10 14:26:10,612 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:816B0C0D44B578E634782C9123DC1EE7
+""2026-04-10 14:26:10,612 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:816B0C0D44B578E634782C9123DC1EE7
+""2026-04-10 14:26:10,612 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:47BE51B96D59054BF09BF5063D9BDD62
+""2026-04-10 14:26:10,612 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:816B0C0D44B578E634782C9123DC1EE7
+""2026-04-10 14:26:11,877 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCPvCiCT1YvbbrIFgiSiyihnxHp3iT_Gf7SYQ6Q_K3Ax5lv_1ugEQxs87gsNpVsFIe0JYpyxVeSV1_2dhjCGBxjKja7J
+""2026-04-10 14:26:32,981 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 14:26:34,663 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 17:10:19,654 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQI3OdCsMJrBpb8fmCBR9S1ZZYO4nSQfaTTjlvMysZoptLCoFw911aM9r7mbNJOumQa8CBV7cRb1A8.RPt4DfDeQPcVpU
+""2026-04-10 17:10:41,487 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:10:43,554 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 17:10:43,560 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 17:11:41,881 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQEbooDFiZ7BRV_LD3DHNmcQfVhPe8sj164J2le..X5e3np6WkDVZ9bz.LG7f8M92tCIdUvg7eKo4V6bHqG.dY.qYPyip
+""2026-04-10 17:12:00,790 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:12:02,324 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 17:12:02,330 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 17:12:55,080 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFhH4yuk.ToPNfjl2a5ilvUZzEWIVx0VdA6ArNy0hajMv2sg5GXMXXgyIWJRFo1nyE99x49Pnrjh7awJjOVVw_RAPtfZ
+""2026-04-10 17:13:14,127 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:13:15,728 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 17:13:15,732 [main] INFO com.automation.test.UserMenuDropDownTest - Test case Failed
+""2026-04-10 17:26:56,266 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQE_CjBTo4ol3Rpjkwj8zmbR9DjamG1xygosWZOPseE0.Uvk05KrCCiNrhZpIHTZcKxXRjRtiHLJsfR5d4PEgpKuaE7G9
+""2026-04-10 17:27:12,263 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:27:15,226 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:29:19,358 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-10 17:29:22,136 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKAOHhQQbEhFtggVMp_kOTQefwkaJ58gcf3ulrYBllbNFMa51V6sRLLGwz0PzEkCmkVIX.W4c5OytTsO3pMGJCOOhbHT
+""2026-04-10 17:29:36,039 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-10 17:29:38,129 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:29:39,332 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:29:39,510 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 17:29:39,512 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-10 17:29:39,513 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-10 17:31:22,147 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFaogJr8ExssakmuiZ_U3vRfwOJrxpLHNzJflBEkhyyAz1qDHxLNjhWvthCCJAXwQBf_bnuuR73srb.Yj0EZxNoDhaBA
+""2026-04-10 17:31:38,579 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:31:40,016 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:34:12,000 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOV73vdmtUbDQDA3ZBK.iOBEG4MiGR5zx_1K176jW0C2lFOdDtDfmBv1BnYPMnDb4C5KeZE0g4eObtpDzBEXXuxRbq_o
+""2026-04-10 17:34:31,500 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:34:33,027 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:49:39,016 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-10 17:49:41,999 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQEFi0Qem1DUjhB9M5NRkRdfO6oVycNEJZEB6pwd.BCfBXikyZssxji1JRYgaN20c5LjqjVbONxdkPWzAekFjqunOu0k5
+""2026-04-10 17:49:58,410 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-10 17:50:00,800 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:50:02,227 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:50:02,556 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 17:50:02,559 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-10 17:50:04,294 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQF4GkXoITZLKkYaOgL35WZLJj8lYWyx744AP0Gtld4lcGPQtoEH_Lfxvi9DnSxkogrjiZ8CaWMr1SHH9Jn8qrmCR5mz8
+""2026-04-10 17:50:11,062 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-10 17:50:11,228 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:50:11,427 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:50:15,523 [main] INFO com.automation.base.BaseTest - My Profile Option is clicked
+""2026-04-10 17:50:16,191 [main] INFO com.automation.base.BaseTest - Edit Contact is clicked
+""2026-04-10 17:50:27,018 [main] INFO com.automation.base.BaseTest - About Option is clicked
+""2026-04-10 17:50:27,518 [main] INFO com.automation.base.BaseTest - data is entred in the last name
+""2026-04-10 17:50:29,822 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-10 17:50:32,785 [main] INFO com.automation.base.BaseTest - Post Button is clicked
+""2026-04-10 17:50:38,229 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-10 17:50:41,266 [main] INFO com.automation.base.BaseTest - Add File Button is clicked
+""2026-04-10 17:50:41,979 [main] INFO com.automation.base.BaseTest - Add File from Computer  is clicked
+""2026-04-10 17:50:42,520 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-10 17:50:54,214 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 17:50:54,215 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test ended with Success........
+""2026-04-10 17:50:56,097 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQIAe4qyxtZ4RphW00t58X_xoGYXXpaeFfGD3vfsX0RBKtww3gQduaUuthXT3RYiFKdc2h..ArP9dZynMePOq5_fA9KdJ
+""2026-04-10 17:51:02,183 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-10 17:51:02,210 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:51:02,458 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:51:03,622 [main] INFO com.automation.base.BaseTest - Settings is clicked
+""2026-04-10 17:51:04,029 [main] INFO com.automation.base.BaseTest - My Profile is clicked
+""2026-04-10 17:51:05,516 [main] INFO com.automation.base.BaseTest - Login History is clicked
+""2026-04-10 17:51:06,217 [main] INFO com.automation.base.BaseTest - Log Link Button is clicked
+""2026-04-10 17:51:06,217 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 17:51:06,741 [main] INFO com.automation.base.BaseTest - Display Layout is clicked
+""2026-04-10 17:51:07,740 [main] INFO com.automation.base.BaseTest -  Custom Tab is clicked
+""2026-04-10 17:51:08,359 [main] INFO com.automation.base.BaseTest - Custom App is clicked
+""2026-04-10 17:51:09,619 [main] INFO com.automation.base.BaseTest - Available Tabs is clicked
+""2026-04-10 17:51:10,010 [main] INFO com.automation.base.BaseTest -  Field To Display Right Add button is clicked
+""2026-04-10 17:51:10,631 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-10 17:51:10,632 [main] INFO com.automation.test.UserMenuDropDownTest - Reports field is added to Selected Tabs list 
+""2026-04-10 17:51:11,440 [main] INFO com.automation.base.BaseTest -  switch To Email is clicked
+""2026-04-10 17:51:12,373 [main] INFO com.automation.base.BaseTest - My Email Settings is clicked
+""2026-04-10 17:51:12,635 [main] INFO com.automation.base.BaseTest - data is entred in the Email Name
+""2026-04-10 17:51:12,693 [main] INFO com.automation.base.BaseTest - data is entred in the EmailAddress field
+""2026-04-10 17:51:13,077 [main] INFO com.automation.base.BaseTest - Auto BCC is clicked
+""2026-04-10 17:51:14,128 [main] INFO com.automation.base.BaseTest - Save Email is clicked
+""2026-04-10 17:51:14,129 [main] INFO com.automation.test.UserMenuDropDownTest - Email Page is update with user email details
+""2026-04-10 17:51:14,613 [main] INFO com.automation.base.BaseTest - Calender  is clicked
+""2026-04-10 17:51:15,352 [main] INFO com.automation.base.BaseTest - Activity Reminder is clicked
+""2026-04-10 17:51:15,790 [main] INFO com.automation.base.BaseTest - Test Reminder  is clicked
+""2026-04-10 17:51:15,790 [main] INFO com.automation.test.UserMenuDropDownTest - Sample Reminder pop window is dispayed.
+""2026-04-10 17:51:15,791 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test ended with Success........
+""2026-04-10 17:51:17,245 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQN4gfFechnuXHKgoknF8GGsKj393gwEUmFJm6qz7rs0tlfHmtCW9JMJ1FWe60VGzvCpj1RADUFyHdiTTYbHtAu5ExCCy
+""2026-04-10 17:51:23,637 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-10 17:51:23,673 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:51:23,838 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:51:24,218 [main] INFO com.automation.base.BaseTest - Deve Console is clicked
+""2026-04-10 17:51:24,220 [main] INFO com.automation.test.UserMenuDropDownTest - CE82971EAE052436B3CB2B2BCF072029
+""2026-04-10 17:51:24,239 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:CE82971EAE052436B3CB2B2BCF072029
+""2026-04-10 17:51:24,239 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:CE82971EAE052436B3CB2B2BCF072029
+""2026-04-10 17:51:24,239 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:42D3E6D3F45CF5689A30FB9B8413F7CC
+""2026-04-10 17:51:24,239 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:CE82971EAE052436B3CB2B2BCF072029
+""2026-04-10 17:51:24,244 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:AC5690BA2F4CBDD99480700686DF8035
+""2026-04-10 17:51:24,244 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:CE82971EAE052436B3CB2B2BCF072029
+""2026-04-10 17:51:24,270 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test ended with Success........
+""2026-04-10 17:51:25,591 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDoepWXUa9uQ1U1tpu6lm0964_9XiZeoUHewPEoyFF5CfH_jsovMa7TTC9JXsb1q6GuWcsjea1lglIr0xvrgY0qkVmWI
+""2026-04-10 17:51:48,993 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-10 17:51:49,031 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 17:51:49,192 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 17:51:50,790 [main] INFO com.automation.base.BaseTest - Logout Button is clicked
+""2026-04-10 17:51:50,790 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 17:51:50,790 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test ended with Success........
+""2026-04-10 17:51:50,797 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-10 23:55:02,027 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-10 23:55:14,517 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBECsJANOun.FERj1bf0OCgkVjJT71qOSjVAnaNFxKdy0cO3QxzOLMi9OCuWktBdMA8FrAC7eJCWa37v10AhM4KOeIO5
+""2026-04-10 23:55:33,804 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-10 23:55:35,609 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 23:55:39,667 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 23:55:40,045 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-10 23:55:40,056 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-10 23:55:42,273 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQM3HYprrmeQj53NvKtXOpEcnNddhjT3OWHviR5tZSNtd0fHSNLQXnl27T0H3_L6z7EHuEdEbD9XGPpc840noC13CU.Mp
+""2026-04-10 23:55:51,911 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-10 23:55:52,129 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 23:55:52,400 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 23:55:56,146 [main] INFO com.automation.base.BaseTest - My Profile Option is clicked
+""2026-04-10 23:55:56,851 [main] INFO com.automation.base.BaseTest - Edit Contact is clicked
+""2026-04-10 23:56:08,474 [main] INFO com.automation.base.BaseTest - About Option is clicked
+""2026-04-10 23:56:09,090 [main] INFO com.automation.base.BaseTest - data is entred in the last name
+""2026-04-10 23:56:11,289 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-10 23:56:14,559 [main] INFO com.automation.base.BaseTest - Post Button is clicked
+""2026-04-10 23:56:21,044 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-10 23:56:24,703 [main] INFO com.automation.base.BaseTest - Add File Button is clicked
+""2026-04-10 23:56:26,078 [main] INFO com.automation.base.BaseTest - Add File from Computer  is clicked
+""2026-04-10 23:56:27,052 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-10 23:56:39,995 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-10 23:56:39,998 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test ended with Success........
+""2026-04-10 23:56:41,953 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQP_U_HAQhnuxW6SmQouupT9FGYcAhBV8TKb6nrkMfizxekyKSRZdjPGpUedw.EtagDPeA2axjvBaGx8INvLk2eEpsDrP
+""2026-04-10 23:56:50,028 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-10 23:56:50,058 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 23:56:50,357 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 23:56:51,305 [main] INFO com.automation.base.BaseTest - Settings is clicked
+""2026-04-10 23:56:51,781 [main] INFO com.automation.base.BaseTest - My Profile is clicked
+""2026-04-10 23:56:52,758 [main] INFO com.automation.base.BaseTest - Login History is clicked
+""2026-04-10 23:56:53,517 [main] INFO com.automation.base.BaseTest - Log Link Button is clicked
+""2026-04-10 23:56:53,517 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-10 23:56:54,190 [main] INFO com.automation.base.BaseTest - Display Layout is clicked
+""2026-04-10 23:56:55,432 [main] INFO com.automation.base.BaseTest -  Custom Tab is clicked
+""2026-04-10 23:56:56,287 [main] INFO com.automation.base.BaseTest - Custom App is clicked
+""2026-04-10 23:56:58,094 [main] INFO com.automation.base.BaseTest - Available Tabs is clicked
+""2026-04-10 23:56:58,553 [main] INFO com.automation.base.BaseTest -  Field To Display Right Add button is clicked
+""2026-04-10 23:56:59,314 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-10 23:56:59,316 [main] INFO com.automation.test.UserMenuDropDownTest - Reports field is added to Selected Tabs list 
+""2026-04-10 23:57:00,122 [main] INFO com.automation.base.BaseTest -  switch To Email is clicked
+""2026-04-10 23:57:01,066 [main] INFO com.automation.base.BaseTest - My Email Settings is clicked
+""2026-04-10 23:57:01,429 [main] INFO com.automation.base.BaseTest - data is entred in the Email Name
+""2026-04-10 23:57:01,495 [main] INFO com.automation.base.BaseTest - data is entred in the EmailAddress field
+""2026-04-10 23:57:01,911 [main] INFO com.automation.base.BaseTest - Auto BCC is clicked
+""2026-04-10 23:57:03,226 [main] INFO com.automation.base.BaseTest - Save Email is clicked
+""2026-04-10 23:57:03,228 [main] INFO com.automation.test.UserMenuDropDownTest - Email Page is update with user email details
+""2026-04-10 23:57:03,921 [main] INFO com.automation.base.BaseTest - Calender  is clicked
+""2026-04-10 23:57:04,797 [main] INFO com.automation.base.BaseTest - Activity Reminder is clicked
+""2026-04-10 23:57:05,450 [main] INFO com.automation.base.BaseTest - Test Reminder  is clicked
+""2026-04-10 23:57:05,451 [main] INFO com.automation.test.UserMenuDropDownTest - Sample Reminder pop window is dispayed.
+""2026-04-10 23:57:05,451 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test ended with Success........
+""2026-04-10 23:57:06,734 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFCfdtH0wFvHchP_mG5svu7jyWpDFXLt5o5DuyXoS.yO9WNCMQ7WVwdssDae8kTG_GNnl1hI4VlEk_5jAFNWZLLlQOe3
+""2026-04-10 23:57:14,822 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-10 23:57:14,978 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 23:57:15,244 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 23:57:15,747 [main] INFO com.automation.base.BaseTest - Deve Console is clicked
+""2026-04-10 23:57:15,756 [main] INFO com.automation.test.UserMenuDropDownTest - A32889942C74F640EE50C19CA4243524
+""2026-04-10 23:57:15,771 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:A32889942C74F640EE50C19CA4243524
+""2026-04-10 23:57:15,772 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:A32889942C74F640EE50C19CA4243524
+""2026-04-10 23:57:15,772 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:3FE52FD5D68BA8DBE43286AD430A0E97
+""2026-04-10 23:57:15,772 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:A32889942C74F640EE50C19CA4243524
+""2026-04-10 23:57:15,775 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test ended with Success........
+""2026-04-10 23:57:17,180 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOzf5D6exXn8D9tZwxWxmV6lTtlShruWV8VltGCtDmguavDF1V_P.ZVnghST3WRsW4.VS0OWN3FuKA0QjRMYGOTe4.Tp
+""2026-04-10 23:57:45,354 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-10 23:57:45,394 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-10 23:57:45,612 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-10 23:57:47,074 [main] INFO com.automation.base.BaseTest - Logout Button is clicked
+""2026-04-10 23:57:47,075 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-10 23:57:47,075 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test ended with Success........
+""2026-04-10 23:57:47,090 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-10 23:57:57,154 [main] ERROR com.automation.utility.SalesForceListener - testcase10@Test ended with failure.....
+""2026-04-10 23:57:57,174 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-10 23:58:07,240 [main] ERROR com.automation.utility.SalesForceListener - testcase11@Test ended with failure.....
+""2026-04-10 23:58:07,250 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-10 23:58:17,319 [main] ERROR com.automation.utility.SalesForceListener - testcase12@Test ended with failure.....
+""2026-04-10 23:58:17,324 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-10 23:58:27,382 [main] ERROR com.automation.utility.SalesForceListener - testcase13@Test ended with failure.....
+""2026-04-10 23:58:27,387 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-10 23:58:37,421 [main] ERROR com.automation.utility.SalesForceListener - testcase14@Test ended with failure.....
+""2026-04-10 23:58:37,424 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:21:38,241 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:21:38,380 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:21:38,399 [main] ERROR com.automation.utility.SalesForceListener - testcase10@Test ended with failure.....
+""2026-04-11 00:21:38,404 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:21:38,405 [main] ERROR com.automation.utility.SalesForceListener - testcase11@Test ended with failure.....
+""2026-04-11 00:21:38,407 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:21:38,408 [main] ERROR com.automation.utility.SalesForceListener - testcase12@Test ended with failure.....
+""2026-04-11 00:21:38,409 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:21:38,409 [main] ERROR com.automation.utility.SalesForceListener - testcase13@Test ended with failure.....
+""2026-04-11 00:21:38,415 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:21:38,416 [main] ERROR com.automation.utility.SalesForceListener - testcase14@Test ended with failure.....
+""2026-04-11 00:21:38,422 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:22:02,893 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:22:03,023 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:22:03,041 [main] ERROR com.automation.utility.SalesForceListener - testcase10@Test ended with failure.....
+""2026-04-11 00:22:03,047 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:22:03,048 [main] ERROR com.automation.utility.SalesForceListener - testcase11@Test ended with failure.....
+""2026-04-11 00:22:03,049 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:22:03,050 [main] ERROR com.automation.utility.SalesForceListener - testcase12@Test ended with failure.....
+""2026-04-11 00:22:03,051 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:22:03,051 [main] ERROR com.automation.utility.SalesForceListener - testcase13@Test ended with failure.....
+""2026-04-11 00:22:03,054 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:22:03,055 [main] ERROR com.automation.utility.SalesForceListener - testcase14@Test ended with failure.....
+""2026-04-11 00:22:03,056 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:23:39,701 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:23:39,938 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:23:39,946 [main] ERROR com.automation.utility.SalesForceListener - testcase10@Test ended with failure.....
+""2026-04-11 00:23:39,960 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:23:39,961 [main] ERROR com.automation.utility.SalesForceListener - testcase11@Test ended with failure.....
+""2026-04-11 00:23:39,963 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:23:39,964 [main] ERROR com.automation.utility.SalesForceListener - testcase12@Test ended with failure.....
+""2026-04-11 00:23:39,966 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:23:39,967 [main] ERROR com.automation.utility.SalesForceListener - testcase13@Test ended with failure.....
+""2026-04-11 00:23:39,970 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:23:39,971 [main] ERROR com.automation.utility.SalesForceListener - testcase14@Test ended with failure.....
+""2026-04-11 00:23:39,973 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:26:36,206 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:26:40,518 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCnzg9dKhJOFXdSWgTO5d0lUW_ZeA6kwlHPOdM471n15JkFuTkJIa.L66PVMvV0LaMaJ9w8WAzdWku5CRJ0ZjOIoK5l7
+""2026-04-11 00:26:59,129 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:27:02,181 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:27:09,212 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:27:11,913 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-11 00:27:13,464 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 00:27:14,698 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:27:14,706 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test ended with Success........
+""2026-04-11 00:27:16,975 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBpNz_SnRJY.Waud9k8m3VGG9s7KAIJ2b_mvD2Xk9tBc6OI0SJHizhTUqOZsJ0Dgivu3WOQDwoY9lxS8xE_tj7C3Jj71
+""2026-04-11 00:27:24,490 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:27:24,737 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:27:25,604 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:27:27,808 [main] INFO com.automation.base.BaseTest - New View Button is clicked
+""2026-04-11 00:27:28,417 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:27:29,488 [main] INFO com.automation.base.BaseTest - View Unique name Button is clicked
+""2026-04-11 00:27:39,572 [main] ERROR com.automation.utility.SalesForceListener - testcase11@Test ended with failure.....
+""2026-04-11 00:27:41,363 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDZaZEdR4lJdJl2hbIGbRzDz8AXTEqi_Nl4IdOZuUN1W__gAeG1aL59vu4idebpPBFBXDU7bNl33ZCNKve0DECQsArGL
+""2026-04-11 00:27:47,846 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:27:48,933 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:27:50,357 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:27:50,787 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:27:50,970 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique name
+""2026-04-11 00:27:51,407 [main] INFO com.automation.base.BaseTest - Specify Filter is clicked
+""2026-04-11 00:27:52,816 [main] INFO com.automation.base.BaseTest - data is entred in the FilterbyValue
+""2026-04-11 00:27:53,052 [main] INFO com.automation.base.BaseTest - Field To Display Name is clicked
+""2026-04-11 00:27:53,627 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:27:53,954 [main] INFO com.automation.base.BaseTest - Field To Display Num  is clicked
+""2026-04-11 00:27:54,305 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:27:54,637 [main] INFO com.automation.base.BaseTest - Field To Display Date  is clicked
+""2026-04-11 00:27:54,810 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:27:55,837 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 00:27:55,838 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test ended with Success........
+""2026-04-11 00:27:57,452 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMH7FOZu.lSUtH38kuV_UQlz.BW_1kciTFSTb3j2nOE4JbtuHnKh9ieIbsxM2S3FxCpcA3D8QGqzNyqM0t2GX4hmeb_S
+""2026-04-11 00:28:03,293 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:28:03,330 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:28:04,276 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:28:06,827 [main] INFO com.automation.base.BaseTest - Merge Option is clicked
+""2026-04-11 00:28:06,925 [main] INFO com.automation.base.BaseTest - data is entred in the switchtoSearchbox
+""2026-04-11 00:28:09,210 [main] INFO com.automation.base.BaseTest - Search Button is clicked
+""2026-04-11 00:28:09,528 [main] INFO com.automation.base.BaseTest - Selectbox1  Button is clicked
+""2026-04-11 00:28:09,740 [main] INFO com.automation.base.BaseTest - Selectbox2 Button is clicked
+""2026-04-11 00:28:12,009 [main] INFO com.automation.base.BaseTest - Next Button is clicked
+""2026-04-11 00:28:12,653 [main] INFO com.automation.base.BaseTest - Merge Button is clicked
+""2026-04-11 00:28:12,753 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test ended with Success........
+""2026-04-11 00:28:14,196 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDMo..RYXQQX6hx5Er7QTjEgCruWTl.267YUTioPmNGHYGgkf7x0vLWvNg1juDQ3AZ7WhnyRjY.gHw0CjQXHxLviEtRx
+""2026-04-11 00:28:22,159 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:28:22,214 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:28:23,047 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:28:34,727 [main] INFO com.automation.base.BaseTest - Account activity Button is clicked
+""2026-04-11 00:28:38,138 [main] INFO com.automation.base.BaseTest - Date Field is clicked
+""2026-04-11 00:28:39,505 [main] INFO com.automation.base.BaseTest - Date Selected is clicked
+""2026-04-11 00:28:41,200 [main] INFO com.automation.base.BaseTest - Start Date Button is clicked
+""2026-04-11 00:28:42,477 [main] INFO com.automation.base.BaseTest - Todays Date is clicked
+""2026-04-11 00:28:43,596 [main] INFO com.automation.base.BaseTest - End Date is clicked
+""2026-04-11 00:28:44,350 [main] INFO com.automation.base.BaseTest - Todays date is clicked
+""2026-04-11 00:28:46,786 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:28:47,452 [main] INFO com.automation.base.BaseTest - Reporter Name is clicked
+""2026-04-11 00:28:47,584 [main] INFO com.automation.base.BaseTest - data is entred in the Repoerter Name added
+""2026-04-11 00:28:47,835 [main] INFO com.automation.base.BaseTest - Reporter Unique Name is clicked
+""2026-04-11 00:28:48,415 [main] INFO com.automation.base.BaseTest - Save and Run Button is clicked
+""2026-04-11 00:28:48,420 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test ended with Success........
+""2026-04-11 00:28:48,426 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:34:55,855 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFuh0b1d_Z3Jyj3SJwrp6m2XvsrlNQD0DedgVQ44LI9euhYW2Fho4Svh.6gTuXYV2H6devV1In8NCcmsGIpJ3W9N8oWe
+""2026-04-11 00:35:16,796 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:35:18,940 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCek4_EU2hCblpZJFgChp1RbFIbhoaaP2QRqsr6z7A2CMl1t0pvU5YsakmrhlNf_qbhO93Z4rkSAxolGjQHrVAQ4NdmB
+""2026-04-11 00:35:27,659 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:35:29,649 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKT2I532AEO7w4Pvarbce5EI3kBB5LfJDAlnbe1pglacxa6i0P.PWJNV4D.qnvlE5Y3hRWFTW8_wpcMq7IA52C0jquQy
+""2026-04-11 00:35:41,636 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:35:43,326 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQHvdhL8WHVwqj2xejX4aKy1KbjwKy3q0oeRB5h.v4ILa87uzgXC0qI6W9WsRWjCQ5G6IF5vexxSbPDy_vOOnAoTUZXf3
+""2026-04-11 00:35:51,504 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:35:53,053 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:35:54,316 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKrz6Iq.oxUP6moVaAUubsNtuZVkoS.01sbAb5vu3A3qxZuN668fDO6u7TUNVo5c5wZCXwpwP_3CpmkFGqn712LLdmr7
+""2026-04-11 00:36:00,368 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:36:00,975 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:37:00,528 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:37:04,586 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQG4MqSW0S89Mq3VrpcHi1Zk9uh7Nedh2dhA_.4bNsFy1i2wAKyBUzZpAss8Yy0evhk8.6RcL_SGi6K7HJGC3QK2KFdqR
+""2026-04-11 00:37:23,075 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:37:23,922 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:37:30,617 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:37:33,445 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-11 00:37:34,536 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 00:37:35,710 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:37:35,716 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test ended with Success........
+""2026-04-11 00:37:37,849 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPSUxFnUhCcwN5dk1YfLrS.w0NqCXfMA6ZyIAlGgwfBmOTH2pg8atlNA1Rs6b7qtfyxS1Zb7pAxlJ3K2hYHSxAHCHtSx
+""2026-04-11 00:37:45,263 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:37:45,523 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:37:46,567 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:37:48,202 [main] INFO com.automation.base.BaseTest - New View Button is clicked
+""2026-04-11 00:37:48,718 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:37:49,524 [main] INFO com.automation.base.BaseTest - View Unique name Button is clicked
+""2026-04-11 00:37:50,298 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 00:37:50,303 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test ended with Success........
+""2026-04-11 00:37:52,716 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDTFqi6KHeRGweAVsEvdlIOFtdSHChdeIq9_72gXMr7nzX8v_L4AKwqRx1xmwTuHa_XjCmIVjOOMldtW3Khq6yUR.0HF
+""2026-04-11 00:37:58,899 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:37:59,752 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:38:00,994 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:38:01,363 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:38:01,565 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique name
+""2026-04-11 00:38:02,182 [main] INFO com.automation.base.BaseTest - Specify Filter is clicked
+""2026-04-11 00:38:03,708 [main] INFO com.automation.base.BaseTest - data is entred in the FilterbyValue
+""2026-04-11 00:38:03,928 [main] INFO com.automation.base.BaseTest - Field To Display Name is clicked
+""2026-04-11 00:38:04,569 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:38:04,798 [main] INFO com.automation.base.BaseTest - Field To Display Num  is clicked
+""2026-04-11 00:38:05,067 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:38:05,333 [main] INFO com.automation.base.BaseTest - Field To Display Date  is clicked
+""2026-04-11 00:38:05,500 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:38:06,227 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 00:38:06,228 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test ended with Success........
+""2026-04-11 00:38:07,932 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCTuRLmxucP5lIi7anxYNnNnB2KL55UAef9vVDp65N6R5qaEj89iQ_gkMGVjNDzdEDglsFiWVsEI7i76Zk2l29_WHYz1
+""2026-04-11 00:38:14,947 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:38:15,018 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:38:15,860 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:38:18,459 [main] INFO com.automation.base.BaseTest - Merge Option is clicked
+""2026-04-11 00:38:18,650 [main] INFO com.automation.base.BaseTest - data is entred in the switchtoSearchbox
+""2026-04-11 00:38:21,169 [main] INFO com.automation.base.BaseTest - Search Button is clicked
+""2026-04-11 00:38:21,488 [main] INFO com.automation.base.BaseTest - Selectbox1  Button is clicked
+""2026-04-11 00:38:21,688 [main] INFO com.automation.base.BaseTest - Selectbox2 Button is clicked
+""2026-04-11 00:38:23,934 [main] INFO com.automation.base.BaseTest - Next Button is clicked
+""2026-04-11 00:38:24,738 [main] INFO com.automation.base.BaseTest - Merge Button is clicked
+""2026-04-11 00:38:24,827 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test ended with Success........
+""2026-04-11 00:38:26,734 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMhLlzJoMjAae41bOMbSsFWXjUV6.rhasEx0E4LASCr1PyxDXR0St9Ble4ZevTL8CeneJFAsDlbGyX_pmgIixzdWAlpX
+""2026-04-11 00:38:33,614 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:38:33,667 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:38:34,282 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:38:43,633 [main] INFO com.automation.base.BaseTest - Account activity Button is clicked
+""2026-04-11 00:38:46,944 [main] INFO com.automation.base.BaseTest - Date Field is clicked
+""2026-04-11 00:38:47,937 [main] INFO com.automation.base.BaseTest - Date Selected is clicked
+""2026-04-11 00:38:49,570 [main] INFO com.automation.base.BaseTest - Start Date Button is clicked
+""2026-04-11 00:38:50,416 [main] INFO com.automation.base.BaseTest - Todays Date is clicked
+""2026-04-11 00:38:51,236 [main] INFO com.automation.base.BaseTest - End Date is clicked
+""2026-04-11 00:38:52,186 [main] INFO com.automation.base.BaseTest - Todays date is clicked
+""2026-04-11 00:38:54,518 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:38:55,198 [main] INFO com.automation.base.BaseTest - Reporter Name is clicked
+""2026-04-11 00:38:55,363 [main] INFO com.automation.base.BaseTest - data is entred in the Repoerter Name added
+""2026-04-11 00:38:55,542 [main] INFO com.automation.base.BaseTest - Reporter Unique Name is clicked
+""2026-04-11 00:38:56,187 [main] INFO com.automation.base.BaseTest - Save and Run Button is clicked
+""2026-04-11 00:38:56,188 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test ended with Success........
+""2026-04-11 00:38:56,197 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 00:42:28,748 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 00:42:32,925 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOUsXgEzWxvz.t3t825Zs0CkFyPGiTxEFnagAmlH.iOCR.g0OLsGHiKPlXb7I3mn3B_h2dpwWTkbSCH8GRnKBHuCjL4u
+""2026-04-11 00:42:51,987 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 00:42:54,215 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:42:59,578 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:43:02,769 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-11 00:43:04,091 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 00:43:05,236 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:43:05,239 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test ended with Success........
+""2026-04-11 00:43:07,286 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAkrxs0.cGo7xkul0nKJCO9FTRe1KRMgfUzoTsl_L65LF0Sgv7wBIcgiDDMLKKVzCV72PfLTVMVgz3CedApb7PysiGkZ
+""2026-04-11 00:43:14,980 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 00:43:15,236 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:43:20,221 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:43:22,499 [main] INFO com.automation.base.BaseTest - New View Button is clicked
+""2026-04-11 00:43:23,575 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:43:24,114 [main] INFO com.automation.base.BaseTest - View Unique name Button is clicked
+""2026-04-11 00:43:25,015 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 00:43:25,021 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test ended with Success........
+""2026-04-11 00:43:26,802 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMdaOa_d3BTrtn1V0loO1_feGXN_TVHyI8yuETbPGJFGZJI3UXjjM7.0XGgg4L8f2b69zWa_YMD2kKOAfhkEVsDcdDUe
+""2026-04-11 00:43:32,771 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 00:43:33,591 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:43:34,954 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:43:35,234 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 00:43:35,393 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique name
+""2026-04-11 00:43:35,987 [main] INFO com.automation.base.BaseTest - Specify Filter is clicked
+""2026-04-11 00:43:37,385 [main] INFO com.automation.base.BaseTest - data is entred in the FilterbyValue
+""2026-04-11 00:43:37,614 [main] INFO com.automation.base.BaseTest - Field To Display Name is clicked
+""2026-04-11 00:43:38,190 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:43:38,487 [main] INFO com.automation.base.BaseTest - Field To Display Num  is clicked
+""2026-04-11 00:43:38,780 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:43:39,080 [main] INFO com.automation.base.BaseTest - Field To Display Date  is clicked
+""2026-04-11 00:43:39,264 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 00:43:40,505 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 00:43:40,506 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test ended with Success........
+""2026-04-11 00:43:42,043 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPsoPLlLZS9RW_X85s.OLD0siKO74UQIwDNgjl0THlzGM_fM_e_Ttm5OERsV6Kzx7g65iCNEZvEPVrBrAXYrE2wOS0t6
+""2026-04-11 00:43:48,187 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 00:43:48,236 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:43:49,103 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:43:51,970 [main] INFO com.automation.base.BaseTest - Merge Option is clicked
+""2026-04-11 00:43:52,068 [main] INFO com.automation.base.BaseTest - data is entred in the switchtoSearchbox
+""2026-04-11 00:43:54,366 [main] INFO com.automation.base.BaseTest - Search Button is clicked
+""2026-04-11 00:43:54,621 [main] INFO com.automation.base.BaseTest - Selectbox1  Button is clicked
+""2026-04-11 00:43:54,813 [main] INFO com.automation.base.BaseTest - Selectbox2 Button is clicked
+""2026-04-11 00:43:55,723 [main] INFO com.automation.base.BaseTest - Next Button is clicked
+""2026-04-11 00:43:56,681 [main] INFO com.automation.base.BaseTest - Merge Button is clicked
+""2026-04-11 00:43:56,858 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test ended with Success........
+""2026-04-11 00:43:58,546 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKDs.cq8jdS7OwP9Wxp1fwC.s_V_yDanbX7HmPg5ONRlD1jWAnkhs80N53nZiLf0b3rOjJnWjRfyRQ8.c_52XoC8zj2w
+""2026-04-11 00:44:04,952 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 00:44:05,096 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 00:44:05,786 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 00:44:15,831 [main] INFO com.automation.base.BaseTest - Account activity Button is clicked
+""2026-04-11 00:44:19,431 [main] INFO com.automation.base.BaseTest - Date Field is clicked
+""2026-04-11 00:44:20,587 [main] INFO com.automation.base.BaseTest - Date Selected is clicked
+""2026-04-11 00:44:22,648 [main] INFO com.automation.base.BaseTest - Start Date Button is clicked
+""2026-04-11 00:44:23,706 [main] INFO com.automation.base.BaseTest - Todays Date is clicked
+""2026-04-11 00:44:24,726 [main] INFO com.automation.base.BaseTest - End Date is clicked
+""2026-04-11 00:44:25,691 [main] INFO com.automation.base.BaseTest - Todays date is clicked
+""2026-04-11 00:44:27,534 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:44:28,289 [main] INFO com.automation.base.BaseTest - Reporter Name is clicked
+""2026-04-11 00:44:28,433 [main] INFO com.automation.base.BaseTest - data is entred in the Repoerter Name added
+""2026-04-11 00:44:28,624 [main] INFO com.automation.base.BaseTest - Reporter Unique Name is clicked
+""2026-04-11 00:44:29,241 [main] INFO com.automation.base.BaseTest - Save and Run Button is clicked
+""2026-04-11 00:44:29,243 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test ended with Success........
+""2026-04-11 00:44:31,010 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQI_upoIyMXy_rH9PY2DByIB5zftd5VP8ifHY6.UoGn3jS_5e7gHZqjdyMb_fk2QzWqMynWM8sEcP0FqXRfHSIoJqvZ60
+""2026-04-11 00:44:37,706 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-11 00:44:37,907 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 00:44:38,484 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 00:44:38,809 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-11 00:44:38,809 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-11 00:44:39,851 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFxZX8GT1lJMFqx6WBthpBIGTio4Eh.vac1PwuyJWUHBizE62DKmVUDG9dN17GA6Y8XBDwmjrnw58xwFYFX65L2D98VB
+""2026-04-11 00:44:45,827 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-11 00:44:45,983 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 00:44:46,157 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 00:44:49,017 [main] INFO com.automation.base.BaseTest - My Profile Option is clicked
+""2026-04-11 00:44:49,758 [main] INFO com.automation.base.BaseTest - Edit Contact is clicked
+""2026-04-11 00:45:01,023 [main] INFO com.automation.base.BaseTest - About Option is clicked
+""2026-04-11 00:45:01,371 [main] INFO com.automation.base.BaseTest - data is entred in the last name
+""2026-04-11 00:45:03,413 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:45:06,946 [main] INFO com.automation.base.BaseTest - Post Button is clicked
+""2026-04-11 00:45:14,497 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-11 00:45:18,292 [main] INFO com.automation.base.BaseTest - Add File Button is clicked
+""2026-04-11 00:45:19,568 [main] INFO com.automation.base.BaseTest - Add File from Computer  is clicked
+""2026-04-11 00:45:20,549 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-11 00:45:30,183 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-11 00:45:30,186 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test ended with Success........
+""2026-04-11 00:45:32,302 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPXH8MBj6wSFRWQv_cIVfd86aWCpj7CwkZNVK1X2I268n7dacYzuvYOhi5JuKmMvnO7eXxXbNWBJFul6lFFQ2IhWgkRb
+""2026-04-11 00:45:42,441 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-11 00:45:42,624 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 00:45:43,062 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 00:45:43,757 [main] INFO com.automation.base.BaseTest - Settings is clicked
+""2026-04-11 00:45:44,258 [main] INFO com.automation.base.BaseTest - My Profile is clicked
+""2026-04-11 00:45:45,320 [main] INFO com.automation.base.BaseTest - Login History is clicked
+""2026-04-11 00:45:46,492 [main] INFO com.automation.base.BaseTest - Log Link Button is clicked
+""2026-04-11 00:45:46,492 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-11 00:45:47,281 [main] INFO com.automation.base.BaseTest - Display Layout is clicked
+""2026-04-11 00:45:48,499 [main] INFO com.automation.base.BaseTest -  Custom Tab is clicked
+""2026-04-11 00:45:49,462 [main] INFO com.automation.base.BaseTest - Custom App is clicked
+""2026-04-11 00:45:50,392 [main] INFO com.automation.base.BaseTest - Available Tabs is clicked
+""2026-04-11 00:45:50,681 [main] INFO com.automation.base.BaseTest -  Field To Display Right Add button is clicked
+""2026-04-11 00:45:51,551 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 00:45:51,553 [main] INFO com.automation.test.UserMenuDropDownTest - Reports field is added to Selected Tabs list 
+""2026-04-11 00:45:52,437 [main] INFO com.automation.base.BaseTest -  switch To Email is clicked
+""2026-04-11 00:45:53,524 [main] INFO com.automation.base.BaseTest - My Email Settings is clicked
+""2026-04-11 00:45:53,765 [main] INFO com.automation.base.BaseTest - data is entred in the Email Name
+""2026-04-11 00:45:53,825 [main] INFO com.automation.base.BaseTest - data is entred in the EmailAddress field
+""2026-04-11 00:45:54,015 [main] INFO com.automation.base.BaseTest - Auto BCC is clicked
+""2026-04-11 00:45:54,972 [main] INFO com.automation.base.BaseTest - Save Email is clicked
+""2026-04-11 00:45:54,973 [main] INFO com.automation.test.UserMenuDropDownTest - Email Page is update with user email details
+""2026-04-11 00:45:55,699 [main] INFO com.automation.base.BaseTest - Calender  is clicked
+""2026-04-11 00:45:56,610 [main] INFO com.automation.base.BaseTest - Activity Reminder is clicked
+""2026-04-11 00:45:57,201 [main] INFO com.automation.base.BaseTest - Test Reminder  is clicked
+""2026-04-11 00:45:57,201 [main] INFO com.automation.test.UserMenuDropDownTest - Sample Reminder pop window is dispayed.
+""2026-04-11 00:45:57,202 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test ended with Success........
+""2026-04-11 00:45:58,750 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQHjOaob1w3qmoYrzM7zXNfihIElH0q3PeprNlLaybGcmxodgtyQ5y.soskCG4OeaEZ82FIvrkTEV2sylQlj171Bh_3bN
+""2026-04-11 00:46:05,525 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-11 00:46:05,576 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 00:46:05,770 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 00:46:06,297 [main] INFO com.automation.base.BaseTest - Deve Console is clicked
+""2026-04-11 00:46:06,299 [main] INFO com.automation.test.UserMenuDropDownTest - BE544CF6AF8270E0A94F7B67B78222BD
+""2026-04-11 00:46:06,344 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:BE544CF6AF8270E0A94F7B67B78222BD
+""2026-04-11 00:46:06,345 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:BE544CF6AF8270E0A94F7B67B78222BD
+""2026-04-11 00:46:06,345 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:F8F1848E191E8B240C8C6620369FC713
+""2026-04-11 00:46:06,345 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:BE544CF6AF8270E0A94F7B67B78222BD
+""2026-04-11 00:46:06,361 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:1BCA6747C8F45039844927B1198861DD
+""2026-04-11 00:46:06,361 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:BE544CF6AF8270E0A94F7B67B78222BD
+""2026-04-11 00:46:06,397 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test ended with Success........
+""2026-04-11 00:46:07,904 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQIdUV1N0fYT9BCYBlimlmmxYyNc8a2CS.wYN8q6klnvUZ3E0aBqvVn6gg_kyGi7AKdj6FkY_CFxoU0aaeM1hkSR8jWA9
+""2026-04-11 00:46:45,663 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-11 00:46:45,714 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 00:46:46,011 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 00:46:47,626 [main] INFO com.automation.base.BaseTest - Logout Button is clicked
+""2026-04-11 00:46:47,627 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-11 00:46:47,627 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test ended with Success........
+""2026-04-11 00:46:47,629 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 01:08:02,602 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 01:08:05,441 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQG_xlPf4N99V.3wN4MOkXH6OT0aOPnJi6A.8mqk1QJkcJrWT7roL1qDtzT_7I.3ZK4YbVSNL57VphkBIXdWwTBtHy8L7
+""2026-04-11 01:08:22,024 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 01:08:24,556 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 01:08:26,908 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:08:29,069 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-11 01:08:29,790 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 01:08:30,064 [main] ERROR com.automation.utility.SalesForceListener - testcase10@Test ended with failure.....
+""2026-04-11 01:08:31,731 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMHFvLwB4uN0r4dV4rNnGbXrBjEtbYECekZ.DLXyvpcRSFyCqA_wylgyc1Q_E0qlKw64OwTnH3gw6P_zeHwjTWWhFgmJ
+""2026-04-11 01:08:31,764 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 01:08:31,767 [main] WARN com.automation.utility.SalesForceListener - testcase11@Test ended with Skip......
+""2026-04-11 01:08:31,775 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 01:08:31,775 [main] WARN com.automation.utility.SalesForceListener - testcase12@Test ended with Skip......
+""2026-04-11 01:08:31,781 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 01:08:31,781 [main] WARN com.automation.utility.SalesForceListener - testcase13@Test ended with Skip......
+""2026-04-11 01:08:31,790 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 01:08:31,791 [main] WARN com.automation.utility.SalesForceListener - testcase14@Test ended with Skip......
+""2026-04-11 01:08:32,765 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQFAn57R30y83XtwZKFJvW5edxmJsZSfn1YHgcW.nbXKfr6Ea28PdhiTLXXW_RNa2fgfCAkwzlUgVy.KgzblSYcZ4vICc
+""2026-04-11 01:08:32,780 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-11 01:08:32,780 [main] WARN com.automation.utility.SalesForceListener - testcase5@Test ended with Skip......
+""2026-04-11 01:08:32,785 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-11 01:08:32,785 [main] WARN com.automation.utility.SalesForceListener - testcase6@Test ended with Skip......
+""2026-04-11 01:08:32,789 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-11 01:08:32,789 [main] WARN com.automation.utility.SalesForceListener - testcase7@Test ended with Skip......
+""2026-04-11 01:08:32,791 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-11 01:08:32,791 [main] WARN com.automation.utility.SalesForceListener - testcase8@Test ended with Skip......
+""2026-04-11 01:08:32,794 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-11 01:08:32,795 [main] WARN com.automation.utility.SalesForceListener - testcase9@Test ended with Skip......
+""2026-04-11 01:08:33,719 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDw.aXUfcwllVKVY1t6iGk0hT0q806jWKArDDwDeT_Smzpd_XfBpvkc73qKEPgIoB5RMk5p9FCgsy0C2no.Qk40IpjD9
+""2026-04-11 01:08:33,727 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test started.............
+""2026-04-11 01:08:33,728 [main] WARN com.automation.utility.SalesForceListener - testcase15@Test ended with Skip......
+""2026-04-11 01:08:33,732 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test started.............
+""2026-04-11 01:08:33,732 [main] WARN com.automation.utility.SalesForceListener - testcase16@Test ended with Skip......
+""2026-04-11 01:08:33,736 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test started.............
+""2026-04-11 01:08:33,736 [main] WARN com.automation.utility.SalesForceListener - testcase17@Test ended with Skip......
+""2026-04-11 01:08:33,740 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test started.............
+""2026-04-11 01:08:33,740 [main] WARN com.automation.utility.SalesForceListener - testcase18@Test ended with Skip......
+""2026-04-11 01:08:33,743 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test started.............
+""2026-04-11 01:08:33,744 [main] WARN com.automation.utility.SalesForceListener - testcase19@Test ended with Skip......
+""2026-04-11 01:08:33,745 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-11 01:10:26,273 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-11 01:10:28,787 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQJVeMin_9_FcQQdG98kCXqtDKKov4D79_tsaH6Xtyh3.nzHlfrAbrgVf8Wn3PML1c78Mkqn7Q5k1L7lecLL6fve3Dlpv
+""2026-04-11 01:10:44,437 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-11 01:10:46,448 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 01:10:49,127 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:10:51,628 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-11 01:10:52,392 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 01:10:53,365 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 01:10:53,367 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test ended with Success........
+""2026-04-11 01:10:54,937 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOxmRYc4WQ5xC952m1xHxb1x_VamXvWwyHRtTnsNt07uD4PFb9CGGzr4hTGiQ1PD7UIr7DYcW_alcraEPf_VXG25i6yW
+""2026-04-11 01:11:02,176 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-11 01:11:02,307 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 01:11:02,941 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:11:04,116 [main] INFO com.automation.base.BaseTest - New View Button is clicked
+""2026-04-11 01:11:04,384 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 01:11:04,789 [main] INFO com.automation.base.BaseTest - View Unique name Button is clicked
+""2026-04-11 01:11:05,436 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 01:11:05,438 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test ended with Success........
+""2026-04-11 01:11:06,904 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQM3JDEDzpF1z00Jx47vseD0VeknFxEoAcsVhCG7Ny665D_8XqPTPi5H4dNH8G7wZV2HhZHpsttQgg.pfHt5sfb7Mtl07
+""2026-04-11 01:11:12,928 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-11 01:11:13,833 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:11:14,991 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:11:15,151 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-11 01:11:15,312 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique name
+""2026-04-11 01:11:15,775 [main] INFO com.automation.base.BaseTest - Specify Filter is clicked
+""2026-04-11 01:11:16,836 [main] INFO com.automation.base.BaseTest - data is entred in the FilterbyValue
+""2026-04-11 01:11:17,029 [main] INFO com.automation.base.BaseTest - Field To Display Name is clicked
+""2026-04-11 01:11:17,518 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 01:11:17,812 [main] INFO com.automation.base.BaseTest - Field To Display Num  is clicked
+""2026-04-11 01:11:18,043 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 01:11:18,256 [main] INFO com.automation.base.BaseTest - Field To Display Date  is clicked
+""2026-04-11 01:11:18,433 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-11 01:11:19,304 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-11 01:11:19,314 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test ended with Success........
+""2026-04-11 01:11:20,951 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBGu210fALgDV4BaYpPPtyPDsIjksUloyMDc7Cr8lv.RGBEKKbxR6yKKvjwASIp8b248HeLBA7lXMXYBSyWPH5MIZQ5x
+""2026-04-11 01:11:26,947 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-11 01:11:26,985 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 01:11:27,637 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:11:28,269 [main] INFO com.automation.base.BaseTest - Merge Option is clicked
+""2026-04-11 01:11:28,327 [main] INFO com.automation.base.BaseTest - data is entred in the switchtoSearchbox
+""2026-04-11 01:11:28,926 [main] INFO com.automation.base.BaseTest - Search Button is clicked
+""2026-04-11 01:11:29,251 [main] INFO com.automation.base.BaseTest - Selectbox1  Button is clicked
+""2026-04-11 01:11:29,418 [main] INFO com.automation.base.BaseTest - Selectbox2 Button is clicked
+""2026-04-11 01:11:31,535 [main] INFO com.automation.base.BaseTest - Next Button is clicked
+""2026-04-11 01:11:32,140 [main] INFO com.automation.base.BaseTest - Merge Button is clicked
+""2026-04-11 01:11:32,172 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test ended with Success........
+""2026-04-11 01:11:33,038 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQB9zip8Q3GsqvB6MjUfyIHKY8FDwAzyZSqRrh7ZTHYgfU1m3OwHP7NYJUbiyC8p07osJVq8pV9xCN_LkHfmh04pCctDq
+""2026-04-11 01:11:40,470 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-11 01:11:40,506 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-11 01:11:42,584 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-11 01:11:49,999 [main] INFO com.automation.base.BaseTest - Account activity Button is clicked
+""2026-04-11 01:11:52,823 [main] INFO com.automation.base.BaseTest - Date Field is clicked
+""2026-04-11 01:11:53,681 [main] INFO com.automation.base.BaseTest - Date Selected is clicked
+""2026-04-11 01:11:55,217 [main] INFO com.automation.base.BaseTest - Start Date Button is clicked
+""2026-04-11 01:11:55,898 [main] INFO com.automation.base.BaseTest - Todays Date is clicked
+""2026-04-11 01:11:56,533 [main] INFO com.automation.base.BaseTest - End Date is clicked
+""2026-04-11 01:11:57,324 [main] INFO com.automation.base.BaseTest - Todays date is clicked
+""2026-04-11 01:11:58,684 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 01:11:59,434 [main] INFO com.automation.base.BaseTest - Reporter Name is clicked
+""2026-04-11 01:11:59,584 [main] INFO com.automation.base.BaseTest - data is entred in the Repoerter Name added
+""2026-04-11 01:11:59,827 [main] INFO com.automation.base.BaseTest - Reporter Unique Name is clicked
+""2026-04-11 01:12:00,329 [main] INFO com.automation.base.BaseTest - Save and Run Button is clicked
+""2026-04-11 01:12:00,330 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test ended with Success........
+""2026-04-11 01:12:01,385 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQNIwqMHWg_wF126Y7pxoF4d0bnhha06idPBWqx0EPJken4waVTiZb.E5wWZGbkdg9eVaBtXMzN_B2_v5u96l6ec0.k77
+""2026-04-11 01:12:07,405 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-11 01:12:07,481 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 01:12:07,882 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 01:12:08,119 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-11 01:12:08,119 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-11 01:12:09,016 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQGBUYdj5_aYpmiOQ5Wn9XTfStL7bzUWktpbUt7efSBvq8RgKu1__U0k5pEQZOR6pADj.m17GvmPqyefYzTUFuzpz0Xxa
+""2026-04-11 01:12:15,029 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-11 01:12:15,149 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 01:12:15,373 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 01:12:17,800 [main] INFO com.automation.base.BaseTest - My Profile Option is clicked
+""2026-04-11 01:12:18,307 [main] INFO com.automation.base.BaseTest - Edit Contact is clicked
+""2026-04-11 01:12:29,207 [main] INFO com.automation.base.BaseTest - About Option is clicked
+""2026-04-11 01:12:29,367 [main] INFO com.automation.base.BaseTest - data is entred in the last name
+""2026-04-11 01:12:31,098 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 01:12:33,778 [main] INFO com.automation.base.BaseTest - Post Button is clicked
+""2026-04-11 01:12:39,753 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-11 01:12:43,142 [main] INFO com.automation.base.BaseTest - Add File Button is clicked
+""2026-04-11 01:12:44,030 [main] INFO com.automation.base.BaseTest - Add File from Computer  is clicked
+""2026-04-11 01:12:44,923 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-11 01:12:56,136 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-11 01:12:56,137 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test ended with Success........
+""2026-04-11 01:12:57,506 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBixkyuH4wL8OhrksEMF0xpg7iO9EVUVFoqsWeTyhXbPNNK9ACrrIaWrM_kdcU4nOdsZ6VTUyl3Dm5V.F82mXeFMMoDf
+""2026-04-11 01:13:05,977 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-11 01:13:06,107 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 01:13:06,359 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 01:13:07,005 [main] INFO com.automation.base.BaseTest - Settings is clicked
+""2026-04-11 01:13:07,429 [main] INFO com.automation.base.BaseTest - My Profile is clicked
+""2026-04-11 01:13:08,411 [main] INFO com.automation.base.BaseTest - Login History is clicked
+""2026-04-11 01:13:09,493 [main] INFO com.automation.base.BaseTest - Log Link Button is clicked
+""2026-04-11 01:13:09,495 [main] INFO com.automation.test.UserMenuDropDownTest - Login history is displayed and the data is downloaded in .csv format.
+""2026-04-11 01:13:10,132 [main] INFO com.automation.base.BaseTest - Display Layout is clicked
+""2026-04-11 01:13:11,173 [main] INFO com.automation.base.BaseTest -  Custom Tab is clicked
+""2026-04-11 01:13:11,974 [main] INFO com.automation.base.BaseTest - Custom App is clicked
+""2026-04-11 01:13:12,820 [main] INFO com.automation.base.BaseTest - Available Tabs is clicked
+""2026-04-11 01:13:13,092 [main] INFO com.automation.base.BaseTest -  Field To Display Right Add button is clicked
+""2026-04-11 01:13:13,936 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 01:13:13,937 [main] INFO com.automation.test.UserMenuDropDownTest - Reports field is added to Selected Tabs list 
+""2026-04-11 01:13:14,893 [main] INFO com.automation.base.BaseTest -  switch To Email is clicked
+""2026-04-11 01:13:15,815 [main] INFO com.automation.base.BaseTest - My Email Settings is clicked
+""2026-04-11 01:13:16,029 [main] INFO com.automation.base.BaseTest - data is entred in the Email Name
+""2026-04-11 01:13:16,096 [main] INFO com.automation.base.BaseTest - data is entred in the EmailAddress field
+""2026-04-11 01:13:16,341 [main] INFO com.automation.base.BaseTest - Auto BCC is clicked
+""2026-04-11 01:13:17,006 [main] INFO com.automation.base.BaseTest - Save Email is clicked
+""2026-04-11 01:13:17,008 [main] INFO com.automation.test.UserMenuDropDownTest - Email Page is update with user email details
+""2026-04-11 01:13:17,940 [main] INFO com.automation.base.BaseTest - Calender  is clicked
+""2026-04-11 01:13:18,731 [main] INFO com.automation.base.BaseTest - Activity Reminder is clicked
+""2026-04-11 01:13:19,158 [main] INFO com.automation.base.BaseTest - Test Reminder  is clicked
+""2026-04-11 01:13:19,159 [main] INFO com.automation.test.UserMenuDropDownTest - Sample Reminder pop window is dispayed.
+""2026-04-11 01:13:19,159 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test ended with Success........
+""2026-04-11 01:13:20,100 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCAFdWpzdRSvS_1Zylv9rbOtTzwvYqe4AwEIxKvpS8Ag_A50.HEZEe.rfgDvZB21OyPxktbSoEv2yYus1VHlRWIhBHUN
+""2026-04-11 01:13:26,356 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-11 01:13:26,382 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 01:13:26,549 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 01:13:27,285 [main] INFO com.automation.base.BaseTest - Deve Console is clicked
+""2026-04-11 01:13:27,286 [main] INFO com.automation.test.UserMenuDropDownTest - 12FF62F9C4BA7AA04BB76407D835BE24
+""2026-04-11 01:13:27,315 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:12FF62F9C4BA7AA04BB76407D835BE24
+""2026-04-11 01:13:27,315 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:12FF62F9C4BA7AA04BB76407D835BE24
+""2026-04-11 01:13:27,315 [main] INFO com.automation.test.UserMenuDropDownTest - devconsole:2834C4BA7A112146BA7CBB7612AA4DF1
+""2026-04-11 01:13:27,316 [main] INFO com.automation.test.UserMenuDropDownTest - salesforcehome:12FF62F9C4BA7AA04BB76407D835BE24
+""2026-04-11 01:13:27,318 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test ended with Success........
+""2026-04-11 01:13:28,377 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDDEI3MZ2URxicAjFjCVkyw9o.rNLNszket4w7IbWMNKO8VuoFc63otzaJYVJZBXq4zbAqCmPIH7xhECzryabcZIe4X5
+""2026-04-11 01:13:53,385 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-11 01:13:53,411 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-11 01:13:53,575 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-11 01:13:55,148 [main] INFO com.automation.base.BaseTest - Logout Button is clicked
+""2026-04-11 01:13:55,149 [main] INFO com.automation.test.UserMenuDropDownTest - User Log Out successfully
+""2026-04-11 01:13:55,149 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test ended with Success........
+""2026-04-11 01:13:55,972 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKw..7S5_Qz80Q8yL6s9RhrivmUFTi321Bho7qzAXO0e5Gv_LnX53XgnCHg.88xpCH.VICwxhzyAYP7CM2G8Rk6JOi4Y
+""2026-04-11 01:14:03,224 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test started.............
+""2026-04-11 01:14:03,264 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-11 01:14:04,376 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-11 01:14:04,387 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities View tab clicked
+""2026-04-11 01:14:04,956 [main] INFO com.automation.base.BaseTest - Opportunities View Button is clicked
+""2026-04-11 01:14:05,007 [main] INFO com.automation.test.CreateOpportunityTest - [[[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (d853b8ab4b83d2cdd5a864e74cc6a144)] -> id: fcf]] -> tag name: option]]
+""2026-04-11 01:14:05,055 [main] INFO com.automation.test.CreateOpportunityTest - All Opportunities
+""2026-04-11 01:14:05,142 [main] INFO com.automation.test.CreateOpportunityTest - Closing Next Month
+""2026-04-11 01:14:05,146 [main] INFO com.automation.test.CreateOpportunityTest - Closing This Month
+""2026-04-11 01:14:05,151 [main] INFO com.automation.test.CreateOpportunityTest - My Opportunities
+""2026-04-11 01:14:05,155 [main] INFO com.automation.test.CreateOpportunityTest - New Last Week
+""2026-04-11 01:14:05,158 [main] INFO com.automation.test.CreateOpportunityTest - New This Week
+""2026-04-11 01:14:05,162 [main] INFO com.automation.test.CreateOpportunityTest - Opportunity Pipeline
+""2026-04-11 01:14:05,168 [main] INFO com.automation.test.CreateOpportunityTest - Private
+""2026-04-11 01:14:05,172 [main] INFO com.automation.test.CreateOpportunityTest - Recently Viewed Opportunities
+""2026-04-11 01:14:05,178 [main] INFO com.automation.test.CreateOpportunityTest - Won
+""2026-04-11 01:14:05,179 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test ended with Success........
+""2026-04-11 01:14:06,399 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQNHQrqnB.pTrfF6CaciJkHqM1YocZaRMhXdOybpmdUlnJeYUBOaLpsXBLOQPqiUBuXu.gSBa3dxVsHgXPjVUW3ZvWFRh
+""2026-04-11 01:14:12,420 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test started.............
+""2026-04-11 01:14:12,548 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-11 01:14:13,929 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-11 01:14:15,178 [main] INFO com.automation.base.BaseTest - New Opportunity Button is clicked
+""2026-04-11 01:14:15,285 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-11 01:14:16,069 [main] INFO com.automation.base.BaseTest - Close Date Calender is clicked
+""2026-04-11 01:14:16,606 [main] INFO com.automation.base.BaseTest - Close Date Selected is clicked
+""2026-04-11 01:14:18,769 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-11 01:14:18,771 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test ended with Success........
+""2026-04-11 01:14:19,669 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQHHdSJB6BOH05eGGZuKeU26fkdpq0OcHVT6POdXXlI.S2r9xEowObz95p.m8GQXH4nB5I6wnXYYyl.izFAhQS7CedQz6
+""2026-04-11 01:14:27,379 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test started.............
+""2026-04-11 01:14:27,447 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-11 01:14:28,207 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-11 01:14:28,798 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities Pipeline clicked
+""2026-04-11 01:14:30,951 [main] INFO com.automation.base.BaseTest - Opportunity Pipeline is clicked
+""2026-04-11 01:14:30,951 [main] INFO com.automation.test.CreateOpportunityTest -  Opportunities PipeLine report opened
+""2026-04-11 01:14:30,951 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test ended with Success........
+""2026-04-11 01:14:31,906 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQLN7BBnKILv4CrNF_WEaxWv6NmF2NPBmE8x1RI787js4ly6YFADAh92LrG6FCjCrjHUHWxJ1hahIGmPmjdGGThQC9cEJ
+""2026-04-11 01:14:37,859 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test started.............
+""2026-04-11 01:14:37,881 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-11 01:14:38,545 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-11 01:14:39,387 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-11 01:14:40,883 [main] INFO com.automation.base.BaseTest -  Stuck Opportunities clicked is clicked
+""2026-04-11 01:14:40,883 [main] INFO com.automation.test.CreateOpportunityTest -  Stuck Opportunities report opened
+""2026-04-11 01:14:40,884 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test ended with Success........
+""2026-04-11 01:14:41,904 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQIjmu9GxJHp1uPfAultz.xCaNV10UhHVnKuN6w15JNCpHGy5BVtPbYRtPSxMBk4bXp4tnfshUgHAEpfdZOpZuw62c_Z3
+""2026-04-11 01:14:47,851 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test started.............
+""2026-04-11 01:14:47,879 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-11 01:14:48,509 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-11 01:14:48,521 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-11 01:14:49,221 [main] INFO com.automation.base.BaseTest - Quarterly Summary clicked is clicked
+""2026-04-11 01:14:49,466 [main] INFO com.automation.test.CreateOpportunityTest - Current FQ
+""2026-04-11 01:14:49,470 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next FQ
+""2026-04-11 01:14:49,474 [main] INFO com.automation.test.CreateOpportunityTest - Next FQ
+""2026-04-11 01:14:49,478 [main] INFO com.automation.test.CreateOpportunityTest - Previous FQ
+""2026-04-11 01:14:49,481 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next 3 FQ
+""2026-04-11 01:14:49,485 [main] INFO com.automation.test.CreateOpportunityTest - Current FY
+""2026-04-11 01:14:49,488 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next FY
+""2026-04-11 01:14:49,492 [main] INFO com.automation.test.CreateOpportunityTest - Current and Previous FY
+""2026-04-11 01:14:49,495 [main] INFO com.automation.test.CreateOpportunityTest - Previous FY
+""2026-04-11 01:14:49,498 [main] INFO com.automation.test.CreateOpportunityTest - Next FY
+""2026-04-11 01:14:49,545 [main] INFO com.automation.test.CreateOpportunityTest - trueQclicked
+""2026-04-11 01:14:50,090 [main] INFO com.automation.base.BaseTest - Quarterly Summary include  is clicked
+""2026-04-11 01:14:50,101 [main] INFO com.automation.test.CreateOpportunityTest - All Opportunities
+""2026-04-11 01:14:50,105 [main] INFO com.automation.test.CreateOpportunityTest - Open Opportunities
+""2026-04-11 01:14:50,109 [main] INFO com.automation.test.CreateOpportunityTest - Closed Opportunities
+""2026-04-11 01:14:50,113 [main] INFO com.automation.test.CreateOpportunityTest - Closed/Won Opportunities
+""2026-04-11 01:14:51,550 [main] INFO com.automation.base.BaseTest - Run Report Button is clicked
+""2026-04-11 01:14:51,550 [main] INFO com.automation.test.CreateOpportunityTest - Report page is Displayed
+""2026-04-11 01:14:51,551 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test ended with Success........
+""2026-04-11 01:14:51,552 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-13 00:29:59,772 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-13 00:30:12,218 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBTSC5OC__fSL7TKz9BNYBIeXNXVMsCtRbnUVEyckXLm9gFNCgjQp_8cD8CqrlHSTgeFzlWoRH_CdDlCitj4zXscwZwf
+""2026-04-13 00:30:30,783 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-13 00:30:32,143 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-13 00:30:36,721 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:30:38,505 [main] INFO com.automation.base.BaseTest - New Accounts option is clicked
+""2026-04-13 00:30:39,156 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-13 00:30:43,199 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-13 00:30:43,209 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test ended with Success........
+""2026-04-13 00:30:44,964 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDDxG0GJhW4.QJqE.6b60k4eMvVAcVUhe9Osqk2gF.Rw75QbNIahV_9EvBgmkUa8lB9we_ps4GX7VPDjPVK.pJHYPX1X
+""2026-04-13 00:30:51,879 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-13 00:30:52,035 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-13 00:30:52,966 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:30:54,678 [main] INFO com.automation.base.BaseTest - New View Button is clicked
+""2026-04-13 00:30:55,038 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-13 00:30:55,472 [main] INFO com.automation.base.BaseTest - View Unique name Button is clicked
+""2026-04-13 00:30:56,207 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:30:56,211 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test ended with Success........
+""2026-04-13 00:30:58,252 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQDwPIPhdb6HJ0jwEkHKq6NMrl5DjBHtW4ONdTgJDL_XyAqp8sIv7yGjh0chceeKxlsGl7m55iIXytgz1EBdbCsUAJs_n
+""2026-04-13 00:31:04,451 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-13 00:31:05,524 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:31:06,821 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:31:07,336 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-13 00:31:07,494 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique name
+""2026-04-13 00:31:07,894 [main] INFO com.automation.base.BaseTest - Specify Filter is clicked
+""2026-04-13 00:31:09,057 [main] INFO com.automation.base.BaseTest - data is entred in the FilterbyValue
+""2026-04-13 00:31:09,316 [main] INFO com.automation.base.BaseTest - Field To Display Name is clicked
+""2026-04-13 00:31:09,817 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-13 00:31:10,085 [main] INFO com.automation.base.BaseTest - Field To Display Num  is clicked
+""2026-04-13 00:31:10,299 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-13 00:31:10,548 [main] INFO com.automation.base.BaseTest - Field To Display Date  is clicked
+""2026-04-13 00:31:10,706 [main] INFO com.automation.base.BaseTest - Field To Display right Add Button  is clicked
+""2026-04-13 00:31:11,475 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:31:11,477 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test ended with Success........
+""2026-04-13 00:31:13,706 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMq.ZR3eFTkZPUlva68ATpatUZV1UI.F70LNgCtN0sqIjfxsTDmyPjoFT29UcCxbVzupBf4dmbmoya929FAfcdm90NJn
+""2026-04-13 00:31:20,802 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-13 00:31:20,845 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-13 00:31:21,650 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:31:23,865 [main] INFO com.automation.base.BaseTest - Merge Option is clicked
+""2026-04-13 00:31:23,925 [main] INFO com.automation.base.BaseTest - data is entred in the switchtoSearchbox
+""2026-04-13 00:31:26,541 [main] INFO com.automation.base.BaseTest - Search Button is clicked
+""2026-04-13 00:31:26,760 [main] INFO com.automation.base.BaseTest - Selectbox1  Button is clicked
+""2026-04-13 00:31:26,924 [main] INFO com.automation.base.BaseTest - Selectbox2 Button is clicked
+""2026-04-13 00:31:29,108 [main] INFO com.automation.base.BaseTest - Next Button is clicked
+""2026-04-13 00:31:29,632 [main] INFO com.automation.base.BaseTest - Merge Button is clicked
+""2026-04-13 00:31:29,691 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test ended with Success........
+""2026-04-13 00:31:31,031 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBAleNsJOgkEwLy5ovpCwZUJ9CEVBOLAIPb4rvIz8JalYBQ9fjN7lAkBHWmBvlpUr20_QiQAQZwICTo5E81EtikBTxPz
+""2026-04-13 00:31:38,390 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-13 00:31:38,437 [main] INFO com.automation.test.CreateAccountTest - true
+""2026-04-13 00:31:39,040 [main] INFO com.automation.base.BaseTest - Account Button is clicked
+""2026-04-13 00:31:48,430 [main] INFO com.automation.base.BaseTest - Account activity Button is clicked
+""2026-04-13 00:31:51,275 [main] INFO com.automation.base.BaseTest - Date Field is clicked
+""2026-04-13 00:31:52,103 [main] INFO com.automation.base.BaseTest - Date Selected is clicked
+""2026-04-13 00:31:53,488 [main] INFO com.automation.base.BaseTest - Start Date Button is clicked
+""2026-04-13 00:31:54,370 [main] INFO com.automation.base.BaseTest - Todays Date is clicked
+""2026-04-13 00:31:55,149 [main] INFO com.automation.base.BaseTest - End Date is clicked
+""2026-04-13 00:31:55,698 [main] INFO com.automation.base.BaseTest - Todays date is clicked
+""2026-04-13 00:31:57,062 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-13 00:31:57,584 [main] INFO com.automation.base.BaseTest - Reporter Name is clicked
+""2026-04-13 00:31:57,768 [main] INFO com.automation.base.BaseTest - data is entred in the Repoerter Name added
+""2026-04-13 00:31:58,048 [main] INFO com.automation.base.BaseTest - Reporter Unique Name is clicked
+""2026-04-13 00:31:58,567 [main] INFO com.automation.base.BaseTest - Save and Run Button is clicked
+""2026-04-13 00:31:58,568 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test ended with Success........
+""2026-04-13 00:32:00,026 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQH10mfP6jARoLEobWe6c5PT7DpL6dcVJswvPocv827TwPqw3VqoqwoWk5Qw9AfkQkarHM0qZAHPz.8XHyTZrRFlfKGre
+""2026-04-13 00:32:06,723 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-13 00:32:06,861 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-13 00:32:07,477 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-13 00:32:07,847 [main] INFO com.automation.test.UserMenuDropDownTest - Settings is available...
+""2026-04-13 00:32:07,849 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test ended with Success........
+""2026-04-13 00:32:09,388 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKY7JJPYDeyrChI3WkygbZN1XOAN21HjfvDFpKli6x8vG8kyU9IlaDP9WqSNovx7HJKrr_ua7bfk2WdUB0lxVomMGdC1
+""2026-04-13 00:32:15,840 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-13 00:32:16,015 [main] INFO com.automation.test.UserMenuDropDownTest - true
+""2026-04-13 00:32:16,287 [main] INFO com.automation.base.BaseTest - Profile Button is clicked
+""2026-04-13 00:32:19,407 [main] INFO com.automation.base.BaseTest - My Profile Option is clicked
+""2026-04-13 00:32:20,027 [main] INFO com.automation.base.BaseTest - Edit Contact is clicked
+""2026-04-13 00:32:30,800 [main] INFO com.automation.base.BaseTest - About Option is clicked
+""2026-04-13 00:32:30,999 [main] INFO com.automation.base.BaseTest - data is entred in the last name
+""2026-04-13 00:32:32,901 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-13 00:32:35,075 [main] INFO com.automation.base.BaseTest - Post Button is clicked
+""2026-04-13 00:32:41,428 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-13 00:32:44,762 [main] INFO com.automation.base.BaseTest - Add File Button is clicked
+""2026-04-13 00:32:46,316 [main] INFO com.automation.base.BaseTest - Add File from Computer  is clicked
+""2026-04-13 00:32:49,089 [main] INFO com.automation.base.BaseTest - Share Button is clicked
+""2026-04-13 00:33:02,295 [main] INFO com.automation.test.UserMenuDropDownTest - Profile Page Updated...
+""2026-04-13 00:33:02,299 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test ended with Success........
+""2026-04-13 00:33:04,171 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCWb86YPyJ9ZqOJMRDa4QkDOBw9On4UxXBY4JmvoN.7o7NkLomb7_5KZH_j4EvJd5Ud2UQjLU2nwnqVnJEUdCmFg6VzY
+""2026-04-13 00:36:04,252 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-13 00:36:04,256 [main] WARN com.automation.utility.SalesForceListener - testcase7@Test ended with Skip......
+""2026-04-13 00:36:04,261 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-13 00:36:04,262 [main] WARN com.automation.utility.SalesForceListener - testcase8@Test ended with Skip......
+""2026-04-13 00:36:04,264 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-13 00:36:04,264 [main] WARN com.automation.utility.SalesForceListener - testcase9@Test ended with Skip......
+""2026-04-13 00:36:06,320 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQM5BuMstOQRJm1LhzPXVIyTYtdP_mXqDDtIfjtf.Qz5GjcZexSl6CS.6kxwIUPvOK6W1dDUmaBFp6bgosB.cAV1pADje
+""2026-04-13 00:38:17,169 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test started.............
+""2026-04-13 00:38:17,420 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-13 00:38:19,040 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-13 00:38:19,060 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities View tab clicked
+""2026-04-13 00:38:19,919 [main] INFO com.automation.base.BaseTest - Opportunities View Button is clicked
+""2026-04-13 00:38:19,952 [main] INFO com.automation.test.CreateOpportunityTest - [[[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option], [[[[ChromeDriver: chrome on mac (7d76b6de6caf4b558996f0cfce15984c)] -> id: fcf]] -> tag name: option]]
+""2026-04-13 00:38:20,152 [main] INFO com.automation.test.CreateOpportunityTest - All Opportunities
+""2026-04-13 00:38:20,219 [main] INFO com.automation.test.CreateOpportunityTest - Closing Next Month
+""2026-04-13 00:38:20,224 [main] INFO com.automation.test.CreateOpportunityTest - Closing This Month
+""2026-04-13 00:38:20,230 [main] INFO com.automation.test.CreateOpportunityTest - My Opportunities
+""2026-04-13 00:38:20,235 [main] INFO com.automation.test.CreateOpportunityTest - New Last Week
+""2026-04-13 00:38:20,238 [main] INFO com.automation.test.CreateOpportunityTest - New This Week
+""2026-04-13 00:38:20,242 [main] INFO com.automation.test.CreateOpportunityTest - Opportunity Pipeline
+""2026-04-13 00:38:20,249 [main] INFO com.automation.test.CreateOpportunityTest - Private
+""2026-04-13 00:38:20,257 [main] INFO com.automation.test.CreateOpportunityTest - Recently Viewed Opportunities
+""2026-04-13 00:38:20,264 [main] INFO com.automation.test.CreateOpportunityTest - Won
+""2026-04-13 00:38:20,265 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test ended with Success........
+""2026-04-13 00:38:22,032 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAV0x2J4zIlH3H7uiWSeQm6oy9t4Vp3boANRVZDLYJELh0vEDnufrY9XS7e2B68lTRsD._0I_Xs0MLw_OD.4dL9DQgxO
+""2026-04-13 00:38:28,071 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test started.............
+""2026-04-13 00:38:28,207 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-13 00:38:28,978 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-13 00:38:30,331 [main] INFO com.automation.base.BaseTest - New Opportunity Button is clicked
+""2026-04-13 00:38:30,830 [main] INFO com.automation.base.BaseTest - data is entred in the Account Name
+""2026-04-13 00:38:31,639 [main] INFO com.automation.base.BaseTest - Close Date Calender is clicked
+""2026-04-13 00:38:32,185 [main] INFO com.automation.base.BaseTest - Close Date Selected is clicked
+""2026-04-13 00:38:36,685 [main] INFO com.automation.base.BaseTest - Save Button is clicked
+""2026-04-13 00:38:36,687 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test ended with Success........
+""2026-04-13 00:38:37,824 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQBke8s.jRnyd2Gt.od42kAMSRJ0lPhWDpZTI.yUcBDXjLOHOEzQ94xhFbzsb0uSxSBCNM5tfSg.cQS8HlIG_BRXtgxYb
+""2026-04-13 00:38:43,863 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test started.............
+""2026-04-13 00:38:44,053 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities tab clicked
+""2026-04-13 00:38:45,100 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-13 00:38:45,737 [main] INFO com.automation.test.CreateOpportunityTest - true  Opportunities Pipeline clicked
+""2026-04-13 00:38:48,359 [main] INFO com.automation.base.BaseTest - Opportunity Pipeline is clicked
+""2026-04-13 00:38:48,359 [main] INFO com.automation.test.CreateOpportunityTest -  Opportunities PipeLine report opened
+""2026-04-13 00:38:48,360 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test ended with Success........
+""2026-04-13 00:38:49,425 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQD6e.alHTwhkklCDRpnMFp2rpIS7LTvHsZJyeTgA3EYzvHXa6ifhqTvdqV8.FI6KLOJerFRrSEGmIBX2O3eMtkT81Pbm
+""2026-04-13 00:38:55,509 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test started.............
+""2026-04-13 00:38:55,550 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-13 00:38:56,290 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-13 00:38:56,958 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-13 00:38:58,307 [main] INFO com.automation.base.BaseTest -  Stuck Opportunities clicked is clicked
+""2026-04-13 00:38:58,307 [main] INFO com.automation.test.CreateOpportunityTest -  Stuck Opportunities report opened
+""2026-04-13 00:38:58,308 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test ended with Success........
+""2026-04-13 00:38:59,329 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQNzi25JjXHOyH5ZDl97giaSU_P38kSzshvrCevPJ7BMRXeFmSk7s1FZdKEjVuQIRDPNmOH3fVAvs_npsjfZdMNajobwW
+""2026-04-13 00:39:05,352 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test started.............
+""2026-04-13 00:39:05,395 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-13 00:39:06,106 [main] INFO com.automation.base.BaseTest - Opportunities Button is clicked
+""2026-04-13 00:39:06,120 [main] INFO com.automation.test.CreateOpportunityTest - true
+""2026-04-13 00:39:06,781 [main] INFO com.automation.base.BaseTest - Quarterly Summary clicked is clicked
+""2026-04-13 00:39:06,992 [main] INFO com.automation.test.CreateOpportunityTest - Current FQ
+""2026-04-13 00:39:06,997 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next FQ
+""2026-04-13 00:39:07,000 [main] INFO com.automation.test.CreateOpportunityTest - Next FQ
+""2026-04-13 00:39:07,004 [main] INFO com.automation.test.CreateOpportunityTest - Previous FQ
+""2026-04-13 00:39:07,008 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next 3 FQ
+""2026-04-13 00:39:07,012 [main] INFO com.automation.test.CreateOpportunityTest - Current FY
+""2026-04-13 00:39:07,015 [main] INFO com.automation.test.CreateOpportunityTest - Current and Next FY
+""2026-04-13 00:39:07,018 [main] INFO com.automation.test.CreateOpportunityTest - Current and Previous FY
+""2026-04-13 00:39:07,021 [main] INFO com.automation.test.CreateOpportunityTest - Previous FY
+""2026-04-13 00:39:07,024 [main] INFO com.automation.test.CreateOpportunityTest - Next FY
+""2026-04-13 00:39:07,123 [main] INFO com.automation.test.CreateOpportunityTest - trueQclicked
+""2026-04-13 00:39:07,578 [main] INFO com.automation.base.BaseTest - Quarterly Summary include  is clicked
+""2026-04-13 00:39:07,590 [main] INFO com.automation.test.CreateOpportunityTest - All Opportunities
+""2026-04-13 00:39:07,594 [main] INFO com.automation.test.CreateOpportunityTest - Open Opportunities
+""2026-04-13 00:39:07,597 [main] INFO com.automation.test.CreateOpportunityTest - Closed Opportunities
+""2026-04-13 00:39:07,601 [main] INFO com.automation.test.CreateOpportunityTest - Closed/Won Opportunities
+""2026-04-13 00:39:09,191 [main] INFO com.automation.base.BaseTest - Run Report Button is clicked
+""2026-04-13 00:39:09,192 [main] INFO com.automation.test.CreateOpportunityTest - Report page is Displayed
+""2026-04-13 00:39:09,192 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test ended with Success........
+""2026-04-13 00:39:10,021 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQHNPE.KdW7IFGyYBoFM8LrNnmk5jg7b2SewgrIaJzyMWbp3FmiVIOU.SIAw33atlP.ZhO8ZOOBJbtm74VwhohsWAFDl_
+""2026-04-13 00:39:16,085 [main] INFO com.automation.utility.SalesForceListener - testcase20@Test started.............
+""2026-04-13 00:39:16,120 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:39:16,994 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:39:16,995 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:39:16,995 [main] INFO com.automation.utility.SalesForceListener - testcase20@Test ended with Success........
+""2026-04-13 00:39:18,009 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQO6RkWsKYErZQyPBA0hh3_wfAuUwronrasdTAaiQs.Yl02rp9NvNGWUdn4w5KcMjEaazN.ZWSRjPn9JL3dcgB6iYq0rF
+""2026-04-13 00:39:24,146 [main] INFO com.automation.utility.SalesForceListener - testcase21@Test started.............
+""2026-04-13 00:39:24,279 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:39:24,947 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:39:24,948 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:39:25,032 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:39:25,518 [main] INFO com.automation.base.BaseTest - lead View is clicked
+""2026-04-13 00:39:25,537 [main] INFO com.automation.test.LeadTest - All Open Leads
+""2026-04-13 00:39:25,543 [main] INFO com.automation.test.LeadTest - My Unread Leads
+""2026-04-13 00:39:25,547 [main] INFO com.automation.test.LeadTest - Recently Viewed Leads
+""2026-04-13 00:39:25,550 [main] INFO com.automation.test.LeadTest - Today's Leads
+""2026-04-13 00:39:25,555 [main] INFO com.automation.test.LeadTest - View - Custom 1
+""2026-04-13 00:39:25,558 [main] INFO com.automation.test.LeadTest - View - Custom 2
+""2026-04-13 00:39:25,558 [main] INFO com.automation.utility.SalesForceListener - testcase21@Test ended with Success........
+""2026-04-13 00:39:26,536 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQMnZMiomGoctnftBkDO_sr1BY1sOwXoddh7nDYPylCCdeyhKNpuIl24ADo8m_VDaj6uGpGhUgW6VFy.9DWGGVHeqyQKF
+""2026-04-13 00:39:33,671 [main] INFO com.automation.utility.SalesForceListener - testcase22@Test started.............
+""2026-04-13 00:39:33,702 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:39:34,292 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:39:34,292 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:39:34,301 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:39:34,461 [main] INFO com.automation.base.BaseTest - lead View is clicked
+""2026-04-13 00:39:36,970 [main] INFO com.automation.base.BaseTest - Go Button is clicked
+""2026-04-13 00:39:36,970 [main] INFO com.automation.test.LeadTest - Unread Leads are displayed
+""2026-04-13 00:39:39,572 [main] INFO com.automation.base.BaseTest - User profile is clicked
+""2026-04-13 00:39:41,504 [main] INFO com.automation.base.BaseTest - Log out  is clicked
+""2026-04-13 00:39:42,485 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQCCpVPrSH1urwq6qCBj2.KTrSTyLos.73BK5Hy3B1Qg.gmduI8HHHuVN8fwcorQba3ijA8W1gJX3q..NmEj48Tv.w.3f
+""2026-04-13 00:39:52,627 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:39:52,628 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:39:55,290 [main] INFO com.automation.base.BaseTest - Go Button is clicked
+""2026-04-13 00:39:55,293 [main] INFO com.automation.utility.SalesForceListener - testcase22@Test ended with Success........
+""2026-04-13 00:39:56,283 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQECfkEk16ir77vYRWY5D4XvrRqSiwiXfirDqk5TzDU8ySV.XSEAGkzcRcFAFq40Cul4skRadDz8vtkS8oouDBOLgbSFQ
+""2026-04-13 00:40:02,787 [main] INFO com.automation.utility.SalesForceListener - testcase23@Test started.............
+""2026-04-13 00:40:02,882 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:40:03,398 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:40:03,398 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:40:03,407 [main] INFO com.automation.test.LeadTest - true  Lead View tab clicked
+""2026-04-13 00:40:13,985 [main] ERROR com.automation.utility.SalesForceListener - testcase23@Test ended with failure.....
+""2026-04-13 00:40:15,079 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQKTP_08o3TME3tIYznBDtAlc1c2_bG7lgab9j8kInEUGRw71t3oYGWh9U3_738O.REPHp0eLtnSErVw0zIllAAKQRRhm
+""2026-04-13 00:40:20,965 [main] INFO com.automation.utility.SalesForceListener - testcase24@Test started.............
+""2026-04-13 00:40:20,994 [main] INFO com.automation.test.LeadTest - true
+""2026-04-13 00:40:21,611 [main] INFO com.automation.base.BaseTest - Leads Tab is clicked
+""2026-04-13 00:40:21,611 [main] INFO com.automation.test.LeadTest - Lead Tab is Opened
+""2026-04-13 00:40:23,453 [main] INFO com.automation.base.BaseTest - Create New Lead is clicked
+""2026-04-13 00:40:23,877 [main] INFO com.automation.base.BaseTest - data is entred in the Last Name
+""2026-04-13 00:40:23,924 [main] INFO com.automation.base.BaseTest - data is entred in the Company Name
+""2026-04-13 00:40:25,822 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:40:25,823 [main] INFO com.automation.test.LeadTest - New Lead is Created
+""2026-04-13 00:40:25,825 [main] INFO com.automation.utility.SalesForceListener - testcase24@Test ended with Success........
+""2026-04-13 00:40:26,920 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQGLvQVnuDggo9TlOhWrKkoRpF1iVwKNDNetMBthWsV0kMeBbPPWhEdFE2d5_Aj9GFIfO9ThjlcPJMYnr1MdWemp6ayYn
+""2026-04-13 00:40:34,121 [main] INFO com.automation.utility.SalesForceListener - testcase25@Test started.............
+""2026-04-13 00:40:34,185 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:40:35,096 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:40:35,096 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:40:36,121 [main] INFO com.automation.base.BaseTest - Contact New View is clicked
+""2026-04-13 00:40:36,181 [main] INFO com.automation.base.BaseTest - data is entred in the Last Name
+""2026-04-13 00:40:36,203 [main] INFO com.automation.test.ContactsTest - Contact Edit: New Contact ~ Salesforce - Developer Edition
+""2026-04-13 00:40:37,449 [main] INFO com.automation.base.BaseTest - Account Name is clicked
+""2026-04-13 00:40:39,499 [main] INFO com.automation.test.ContactsTest - Search ~ Salesforce - Developer Edition
+""2026-04-13 00:40:40,481 [main] INFO com.automation.base.BaseTest - Element axis is clicked
+""2026-04-13 00:40:42,494 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:40:42,495 [main] INFO com.automation.test.ContactsTest - New Contact is Created
+""2026-04-13 00:40:42,497 [main] INFO com.automation.utility.SalesForceListener - testcase25@Test ended with Success........
+""2026-04-13 00:40:43,871 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQA3hWOOFpL14njLEkQbwmCa5gDgblSeXaJnKJBj0BGCXU2dVbetsKn1j8LyAHAP2x_c4hT2gPzH5Dx3_DbcuBvYc70xj
+""2026-04-13 00:40:50,008 [main] INFO com.automation.utility.SalesForceListener - testcase26@Test started.............
+""2026-04-13 00:40:50,158 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:40:50,861 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:40:50,862 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:40:52,261 [main] INFO com.automation.base.BaseTest - New Contact View Tab is clicked
+""2026-04-13 00:40:52,324 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-13 00:40:52,824 [main] INFO com.automation.base.BaseTest - New Contact View Unique Name is clicked
+""2026-04-13 00:40:53,505 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:40:53,507 [main] INFO com.automation.test.ContactsTest - New Contact View  is Created
+""2026-04-13 00:40:53,509 [main] INFO com.automation.utility.SalesForceListener - testcase26@Test ended with Success........
+""2026-04-13 00:40:54,676 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQOgf5r5NimTLBcUF5I8yj5W6A8.uxb39OdQJCJLvVlI2fy8s4BaEsGD7tG4.LU77gSJ6WZHfeu4yluXmFCTwPgMeknBp
+""2026-04-13 00:41:00,590 [main] INFO com.automation.utility.SalesForceListener - testcase27@Test started.............
+""2026-04-13 00:41:00,630 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:41:01,137 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:41:01,137 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:41:01,768 [main] INFO com.automation.base.BaseTest - Contact View Name is clicked
+""2026-04-13 00:41:02,634 [main] INFO com.automation.utility.SalesForceListener - testcase27@Test ended with Success........
+""2026-04-13 00:41:03,711 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQE3Suf6MoTM0rUcj8tXRSQxzBcj2Tnx8DejjgjO9IGD.FFK9foh2pwy6U2z702Um1aMISwsXKZsOaB7avUBMR8M1c6MM
+""2026-04-13 00:41:09,739 [main] INFO com.automation.utility.SalesForceListener - testcase28@Test started.............
+""2026-04-13 00:41:09,776 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:41:10,496 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:41:10,496 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:41:11,421 [main] INFO com.automation.base.BaseTest - Contact View Name is clicked
+""2026-04-13 00:41:11,422 [main] INFO com.automation.test.ContactsTest - Contact View displays with My contact details
+""2026-04-13 00:41:11,423 [main] INFO com.automation.utility.SalesForceListener - testcase28@Test ended with Success........
+""2026-04-13 00:41:12,321 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQI9tpkwuLKAF8IJpz81NxoiWUdW7uNLWEalplhy2iwRgaKXCTo3H3p43lWEIsNuOwZDKS1ECqQeJPjbIXX6rY4u8f6dY
+""2026-04-13 00:41:19,268 [main] INFO com.automation.utility.SalesForceListener - testcase29@Test started.............
+""2026-04-13 00:41:19,308 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:41:19,882 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:41:19,883 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:41:21,466 [main] INFO com.automation.base.BaseTest - Recent Contact Details is clicked
+""2026-04-13 00:41:21,466 [main] INFO com.automation.test.ContactsTest - Recent Contact Details displayed
+""2026-04-13 00:41:21,467 [main] INFO com.automation.utility.SalesForceListener - testcase29@Test ended with Success........
+""2026-04-13 00:41:22,836 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQAm0d06dCWHdFOn6hFjAl9c736hTd439CM8uAekXkWII7QbgdUCNAl_E4asxBTvDVY7MmgOtQORUgoifQLZ_c9KlanH7
+""2026-04-13 00:41:29,599 [main] INFO com.automation.utility.SalesForceListener - testcase30@Test started.............
+""2026-04-13 00:41:29,638 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:41:29,639 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:41:30,231 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:41:31,096 [main] INFO com.automation.base.BaseTest - Contact New View is clicked
+""2026-04-13 00:41:31,275 [main] INFO com.automation.base.BaseTest - data is entred in the New Unique View 
+""2026-04-13 00:41:31,450 [main] INFO com.automation.base.BaseTest - Contact View Unique Name is clicked
+""2026-04-13 00:41:32,091 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:41:32,562 [main] INFO com.automation.test.ContactsTest - Error: You must enter a value in View Name field
+""2026-04-13 00:41:32,563 [main] INFO com.automation.utility.SalesForceListener - testcase30@Test ended with Success........
+""2026-04-13 00:41:33,724 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPycCx9uYbrOYwBawv8juwnE0WvRBYTTuKAJYewrBq4rWLBIsML_2kZQUByOexbaEWaWsTZ0uBlOeEUKAW4KIaF8rBRY
+""2026-04-13 00:41:39,637 [main] INFO com.automation.utility.SalesForceListener - testcase31@Test started.............
+""2026-04-13 00:41:39,966 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:41:41,597 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:41:41,598 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:41:42,799 [main] INFO com.automation.base.BaseTest - New View is clicked
+""2026-04-13 00:41:43,188 [main] INFO com.automation.base.BaseTest - data is entred in the View Name
+""2026-04-13 00:41:43,288 [main] INFO com.automation.base.BaseTest - data is entred in the View Unique Name
+""2026-04-13 00:41:43,981 [main] INFO com.automation.base.BaseTest - Cancel button is clicked
+""2026-04-13 00:41:43,982 [main] INFO com.automation.test.ContactsTest - New View should not be created
+""2026-04-13 00:41:43,982 [main] INFO com.automation.utility.SalesForceListener - testcase31@Test ended with Success........
+""2026-04-13 00:41:45,528 [main] INFO com.automation.base.BaseSalesForce - https://orgfarm-b3e4ffe1a8-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?sid=00DgK00000KOCvm%21AQEAQPpr9ROUhtvPhqjkMen14lwPxF6k.BjYQ0B5JCSKFuI0CbhhSJ.Y1ast77ZLzylwgDF1jH63FDCbTFCvBQccrcmtVFJi
+""2026-04-13 00:42:00,280 [main] INFO com.automation.utility.SalesForceListener - testcase32@Test started.............
+""2026-04-13 00:42:00,364 [main] INFO com.automation.test.ContactsTest - true
+""2026-04-13 00:42:01,192 [main] INFO com.automation.base.BaseTest - Contact Tab is clicked
+""2026-04-13 00:42:01,192 [main] INFO com.automation.test.ContactsTest - Contact Tab is Opened
+""2026-04-13 00:42:02,058 [main] INFO com.automation.base.BaseTest - New View is clicked
+""2026-04-13 00:42:02,243 [main] INFO com.automation.base.BaseTest - data is entred in the Last Name
+""2026-04-13 00:42:02,246 [main] INFO com.automation.test.ContactsTest - Contact Edit: New Contact ~ Salesforce - Developer Edition
+""2026-04-13 00:42:02,752 [main] INFO com.automation.base.BaseTest - Account Name is clicked
+""2026-04-13 00:42:04,815 [main] INFO com.automation.test.ContactsTest - Search ~ Salesforce - Developer Edition
+""2026-04-13 00:42:05,712 [main] INFO com.automation.base.BaseTest - Added Accounts is clicked
+""2026-04-13 00:42:07,692 [main] INFO com.automation.base.BaseTest - Save is clicked
+""2026-04-13 00:42:07,694 [main] INFO com.automation.test.ContactsTest - New Contact is Created
+""2026-04-13 00:42:07,698 [main] INFO com.automation.utility.SalesForceListener - testcase32@Test ended with Success........
+""2026-04-13 00:42:07,703 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+""2026-04-19 18:45:44,280 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:46:31,185 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:28,554 [main] INFO com.automation.utility.SalesForceListener - TestMy Test started............
+""2026-04-19 18:47:28,653 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:35,930 [main] INFO com.automation.utility.SalesForceListener - testcase10@Test started.............
+""2026-04-19 18:47:35,938 [main] WARN com.automation.utility.SalesForceListener - testcase10@Test ended with Skip......
+""2026-04-19 18:47:35,947 [main] INFO com.automation.utility.SalesForceListener - testcase11@Test started.............
+""2026-04-19 18:47:35,948 [main] WARN com.automation.utility.SalesForceListener - testcase11@Test ended with Skip......
+""2026-04-19 18:47:35,951 [main] INFO com.automation.utility.SalesForceListener - testcase12@Test started.............
+""2026-04-19 18:47:35,951 [main] WARN com.automation.utility.SalesForceListener - testcase12@Test ended with Skip......
+""2026-04-19 18:47:35,954 [main] INFO com.automation.utility.SalesForceListener - testcase13@Test started.............
+""2026-04-19 18:47:35,954 [main] WARN com.automation.utility.SalesForceListener - testcase13@Test ended with Skip......
+""2026-04-19 18:47:35,958 [main] INFO com.automation.utility.SalesForceListener - testcase14@Test started.............
+""2026-04-19 18:47:35,959 [main] WARN com.automation.utility.SalesForceListener - testcase14@Test ended with Skip......
+""2026-04-19 18:47:35,962 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:35,966 [main] INFO com.automation.utility.SalesForceListener - testcase5@Test started.............
+""2026-04-19 18:47:35,966 [main] WARN com.automation.utility.SalesForceListener - testcase5@Test ended with Skip......
+""2026-04-19 18:47:35,968 [main] INFO com.automation.utility.SalesForceListener - testcase6@Test started.............
+""2026-04-19 18:47:35,968 [main] WARN com.automation.utility.SalesForceListener - testcase6@Test ended with Skip......
+""2026-04-19 18:47:35,970 [main] INFO com.automation.utility.SalesForceListener - testcase7@Test started.............
+""2026-04-19 18:47:35,970 [main] WARN com.automation.utility.SalesForceListener - testcase7@Test ended with Skip......
+""2026-04-19 18:47:35,972 [main] INFO com.automation.utility.SalesForceListener - testcase8@Test started.............
+""2026-04-19 18:47:35,972 [main] WARN com.automation.utility.SalesForceListener - testcase8@Test ended with Skip......
+""2026-04-19 18:47:35,976 [main] INFO com.automation.utility.SalesForceListener - testcase9@Test started.............
+""2026-04-19 18:47:35,976 [main] WARN com.automation.utility.SalesForceListener - testcase9@Test ended with Skip......
+""2026-04-19 18:47:35,978 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:35,982 [main] INFO com.automation.utility.SalesForceListener - testcase15@Test started.............
+""2026-04-19 18:47:35,983 [main] WARN com.automation.utility.SalesForceListener - testcase15@Test ended with Skip......
+""2026-04-19 18:47:35,985 [main] INFO com.automation.utility.SalesForceListener - testcase16@Test started.............
+""2026-04-19 18:47:35,985 [main] WARN com.automation.utility.SalesForceListener - testcase16@Test ended with Skip......
+""2026-04-19 18:47:35,986 [main] INFO com.automation.utility.SalesForceListener - testcase17@Test started.............
+""2026-04-19 18:47:35,987 [main] WARN com.automation.utility.SalesForceListener - testcase17@Test ended with Skip......
+""2026-04-19 18:47:35,988 [main] INFO com.automation.utility.SalesForceListener - testcase18@Test started.............
+""2026-04-19 18:47:35,988 [main] WARN com.automation.utility.SalesForceListener - testcase18@Test ended with Skip......
+""2026-04-19 18:47:35,989 [main] INFO com.automation.utility.SalesForceListener - testcase19@Test started.............
+""2026-04-19 18:47:35,990 [main] WARN com.automation.utility.SalesForceListener - testcase19@Test ended with Skip......
+""2026-04-19 18:47:35,991 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:35,997 [main] INFO com.automation.utility.SalesForceListener - testcase20@Test started.............
+""2026-04-19 18:47:35,997 [main] WARN com.automation.utility.SalesForceListener - testcase20@Test ended with Skip......
+""2026-04-19 18:47:36,001 [main] INFO com.automation.utility.SalesForceListener - testcase21@Test started.............
+""2026-04-19 18:47:36,001 [main] WARN com.automation.utility.SalesForceListener - testcase21@Test ended with Skip......
+""2026-04-19 18:47:36,003 [main] INFO com.automation.utility.SalesForceListener - testcase22@Test started.............
+""2026-04-19 18:47:36,004 [main] WARN com.automation.utility.SalesForceListener - testcase22@Test ended with Skip......
+""2026-04-19 18:47:36,005 [main] INFO com.automation.utility.SalesForceListener - testcase23@Test started.............
+""2026-04-19 18:47:36,005 [main] WARN com.automation.utility.SalesForceListener - testcase23@Test ended with Skip......
+""2026-04-19 18:47:36,007 [main] INFO com.automation.utility.SalesForceListener - testcase24@Test started.............
+""2026-04-19 18:47:36,007 [main] WARN com.automation.utility.SalesForceListener - testcase24@Test ended with Skip......
+""2026-04-19 18:47:36,009 [main] INFO com.automation.base.BaseSalesForce - null
+""2026-04-19 18:47:36,015 [main] INFO com.automation.utility.SalesForceListener - testcase25@Test started.............
+""2026-04-19 18:47:36,015 [main] WARN com.automation.utility.SalesForceListener - testcase25@Test ended with Skip......
+""2026-04-19 18:47:36,017 [main] INFO com.automation.utility.SalesForceListener - testcase26@Test started.............
+""2026-04-19 18:47:36,018 [main] WARN com.automation.utility.SalesForceListener - testcase26@Test ended with Skip......
+""2026-04-19 18:47:36,019 [main] INFO com.automation.utility.SalesForceListener - testcase27@Test started.............
+""2026-04-19 18:47:36,019 [main] WARN com.automation.utility.SalesForceListener - testcase27@Test ended with Skip......
+""2026-04-19 18:47:36,021 [main] INFO com.automation.utility.SalesForceListener - testcase28@Test started.............
+""2026-04-19 18:47:36,021 [main] WARN com.automation.utility.SalesForceListener - testcase28@Test ended with Skip......
+""2026-04-19 18:47:36,022 [main] INFO com.automation.utility.SalesForceListener - testcase29@Test started.............
+""2026-04-19 18:47:36,022 [main] WARN com.automation.utility.SalesForceListener - testcase29@Test ended with Skip......
+""2026-04-19 18:47:36,023 [main] INFO com.automation.utility.SalesForceListener - testcase30@Test started.............
+""2026-04-19 18:47:36,023 [main] WARN com.automation.utility.SalesForceListener - testcase30@Test ended with Skip......
+""2026-04-19 18:47:36,026 [main] INFO com.automation.utility.SalesForceListener - testcase31@Test started.............
+""2026-04-19 18:47:36,026 [main] WARN com.automation.utility.SalesForceListener - testcase31@Test ended with Skip......
+""2026-04-19 18:47:36,029 [main] INFO com.automation.utility.SalesForceListener - testcase32@Test started.............
+""2026-04-19 18:47:36,029 [main] WARN com.automation.utility.SalesForceListener - testcase32@Test ended with Skip......
+""2026-04-19 18:47:36,030 [main] INFO com.automation.utility.SalesForceListener - TestMy Test Finished............
+"

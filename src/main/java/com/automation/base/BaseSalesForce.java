@@ -29,8 +29,13 @@ public class BaseSalesForce extends BaseTest{
 	@BeforeMethod()
 	@Parameters("BrowserName")
 	public static void LaunchSalesForceAuth(@Optional("chrome") String browserName) throws InterruptedException {
+<<<<<<< HEAD
 		String consumerK="{Key}";
 		String consumerS="{valiue}";
+=======
+		String consumerK="${consumer_K}";  
+		String consumerS="${consumer_s}"; 
+>>>>>>> 8657c92 (Remove Secret - final - rebase)
 		SalesforceAuth auth=new SalesforceAuth(consumerK, consumerS, false);
 	   String url=(auth.start());
 	     mylog.info(url);
